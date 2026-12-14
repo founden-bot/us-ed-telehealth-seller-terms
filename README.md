@@ -10,8 +10,8 @@ What 51 US sellers of erectile dysfunction treatment (online clinics, cash pharm
 - `usd` is a stated visit fee or membership price; `all_50_states` and `excluded_states` read a states quote.
 - `edmedprices_page` is the seller's page on EDmedPrices.com, where these terms sit beside its current prices.
 
-Companion dataset (prices): https://doi.org/10.5281/zenodo.25198388, live at https://edmedprices.com/data.
-Live comparison: https://edmedprices.com/providers. Method: https://edmedprices.com/methodology.
+Companion dataset (prices): [10.5281/zenodo.25198388](https://doi.org/10.5281/zenodo.25198388), live at [edmedprices.com/data](https://edmedprices.com/data).
+Live comparison: [edmedprices.com/providers](https://edmedprices.com/providers). Method: [edmedprices.com/methodology](https://edmedprices.com/methodology).
 
-License: CC BY 4.0. Credit "EDmedPrices.com" with a link to https://edmedprices.com.
+License: CC BY 4.0. Credit "EDmedPrices.com" with a link to [edmedprices.com](https://edmedprices.com).
 Terms change: check the seller's own page before relying on one. Not medical advice.
