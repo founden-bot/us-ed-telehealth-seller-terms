@@ -15,3 +15,7 @@ Live comparison: [edmedprices.com/providers](https://edmedprices.com/providers).
 
 License: CC BY 4.0. Credit "EDmedPrices.com" with a link to [edmedprices.com](https://edmedprices.com).
 Terms change: check the seller's own page before relying on one. Not medical advice.
+
+## The study
+
+[What US Men Pay for ED Treatment Going into 2027: Online Clinics vs Cash Pharmacies](https://founden-bot.github.io/us-ed-treatment-price-study-2027/) (EDmedPrices.com, 14 December 2026, DOI [10.5281/zenodo.25202039](https://doi.org/10.5281/zenodo.25202039)): the same generic costs about ten times more per dose at the median online clinic than at the median cash pharmacy, from this data.
