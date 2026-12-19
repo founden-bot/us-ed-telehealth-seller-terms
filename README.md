@@ -1,33 +1,39 @@
-# US ED Telehealth Seller Terms (EDmedPrices.com, December 2026)
+# US ED Telehealth Seller Terms (EDmedPrices.com, December 19, 2026)
 
-DOI: [10.5281/zenodo.25199489](https://doi.org/10.5281/zenodo.25199489) · Data: [CSV](data/ed-seller-terms-2026-12-14.csv), [JSON](data/ed-seller-terms-2026-12-14.json) · License: CC BY 4.0
+DOI: [10.5281/zenodo.25409651](https://doi.org/10.5281/zenodo.25409651) | Latest Terms DOI: [10.5281/zenodo.25199489](https://doi.org/10.5281/zenodo.25199489) | Data: [CSV](ed-seller-terms.csv), [JSON](ed-seller-terms.json) | License: CC BY 4.0
 
-What 51 US sellers of erectile dysfunction treatment (online clinics, cash pharmacies, compounders and makers) say on their own pages about the terms around the medicine: the visit fee, membership, the states they serve, how to cancel, shipping, how the prescription happens, paying with an HSA or FSA, insurance, and buying without a subscription.
+What **62 US sellers** of erectile dysfunction treatment (online telehealth clinics, cash pharmacies, compounders, and makers) say on their own pages about the terms around the medicine: visit fees, membership costs, states served, cancellation rules, shipping speed, prescribing workflow, HSA/FSA acceptance, insurance, and buying without a subscription.
 
-- 234 rows, one per seller and topic.
-- Every `quote` is copied word for word from the seller's own page at `source_url`, read on `read_on` (30 Nov to 14 Dec 2026). A quote that was not found word for word in the saved page was left out.
-- `verdict` reads a payment quote: accepts / eligible (HSA/FSA), accepted / not-accepted / not-required (insurance), one-time / not-required (subscription).
-- `usd` is a stated visit fee or membership price; `all_50_states` and `excluded_states` read a states quote.
-- `edmedprices_page` is the seller's page on EDmedPrices.com, where these terms sit beside its current prices.
+- **334 verified quotes**, one per seller and topic, read directly from each seller page through December 19, 2026.
+- Every quote is verified word for word against its saved page at `source_url` with its read date `read_on`.
+- Companion dataset (401 verified cash prices across 62 sellers): [edmedprices.com/data](https://edmedprices.com/data) | [GitHub prices repo](https://founden-bot.github.io/us-ed-medication-prices/).
 
-Companion dataset (prices): [10.5281/zenodo.25198388](https://doi.org/10.5281/zenodo.25198388), live at [edmedprices.com/data](https://edmedprices.com/data).
-Live comparison: [edmedprices.com/providers](https://edmedprices.com/providers). Method: [edmedprices.com/methodology](https://edmedprices.com/methodology).
+## Key Buyer Comparison Hubs (Live, Updated Daily)
 
-License: CC BY 4.0. Credit "EDmedPrices.com" with a link to [edmedprices.com](https://edmedprices.com).
-Terms change: check the seller's own page before relying on one. Not medical advice.
+- [HSA & FSA Eligible US ED Clinics (19 Verified Sellers)](https://edmedprices.com/prices/hsa-fsa)
+- [Online ED Prescriptions & $0 Consult Clinics](https://edmedprices.com/prices/free-consultation)
+- [Buy ED Pills Online Without a Subscription](https://edmedprices.com/prices/no-subscription)
+- [Same-Day, Overnight & Two-Day ED Delivery](https://edmedprices.com/prices/fast-shipping)
+- [Online ED Clinics by US State (50 States + DC)](https://edmedprices.com/prices/states)
+- [Best Online ED Clinics Compared Side by Side](https://edmedprices.com/best/online-ed-clinics)
+- [Verified ED Clinic Promo Codes & Deals](https://edmedprices.com/prices/deals)
+- [ED Prescription Refills, Transfers & Standalone Visits](https://edmedprices.com/prices/refills)
 
-## What the prices show
+## December 16 to 19, 2026 Additions (62 Tracked US Sellers)
 
-The [December 2026 study of clinic and pharmacy prices](https://founden-bot.github.io/us-ed-treatment-price-study-2027/) compares one lowest advertised dose price per seller. For generic sildenafil, the median at clinics was $2.25 versus $0.23 at pharmacies, a ratio of 9.8. For as-needed generic tadalafil, the corresponding figures were $2.54 and $0.43, a ratio of 5.9. Separate fees are excluded.
+Added verified pricing and seller-page terms for newly tracked US telehealth clinics and cash options:
 
-The [refill study](https://founden-bot.github.io/us-ed-refill-costs/) compares three monthly orders with one three-month agreement for the same product and dose count. Download the [matched data and verification script](https://github.com/founden-bot/us-ed-refill-costs) to recalculate the differences.
+- [Affinity Direct](https://edmedprices.com/providers/affinity-direct): FDA-approved generic sildenafil & tadalafil ($2.27/dose; daily tadalafil 5 mg from $22.67/30 days), $0 consult, free 2-day shipping, HSA/FSA itemized receipts, all 50 states.
+- [Wellorithm](https://edmedprices.com/providers/wellorithm): FDA-approved generic sildenafil and tadalafil from $1.99/dose, HSA/FSA accepted, $0 visit fee.
+- [Reboost](https://edmedprices.com/providers/reboost): Compounded ED formulations across 49 states + DC (excluding ND), active code `SUPER50`.
+- [Tides Health](https://edmedprices.com/providers/tides-health): Compounded ED plans billed every 4 weeks for men 21+, HSA/FSA accepted, code `EDMEDPRICES` ($40 off first order).
+- [T-TIME Health](https://edmedprices.com/providers/t-time): Compounded OVERTIME troches (vardenafil 12 mg + tadalafil 12 mg), $99 per 30-day supply (12 troches), code `EDMEDPRICES` (12% off first order).
+- [Surfbound Health](https://edmedprices.com/providers/surfbound-health): Compounded sildenafil, tadalafil, and Quattro sublingual from $39/mo, $0 consult fee, all 50 states.
+- [Pepti](https://edmedprices.com/providers/pepti): FDA-approved generic sildenafil, daily tadalafil, vardenafil, and compounded options, $0 consult fee, free overnight shipping, HSA/FSA accepted.
+- [Nu Image Medical](https://edmedprices.com/providers/nu-image-medical): FDA-approved generic sildenafil & tadalafil and compounded Mt. Everest options across all 50 states, HSA/FSA accepted, overnight shipping available.
+- [Sesame Care](https://edmedprices.com/providers/sesame): Standalone $39 online ED telehealth visits that send prescriptions to any US pharmacy.
+- [RedBox Rx](https://edmedprices.com/providers/redbox-rx), [ZipHealth](https://edmedprices.com/providers/ziphealth), [Dr. B](https://edmedprices.com/providers/dr-b), and [Vitals Vault](https://edmedprices.com/providers/vitals-vault).
 
-## December 16, 2026 Additions (54 US Sellers)
+Browse all 62 sellers side by side at [edmedprices.com/providers](https://edmedprices.com/providers) or query live via our keyless [JSON API & MCP server](https://edmedprices.com/assistants).
 
-Added verified seller terms for three additional US ED telehealth providers (live at [edmedprices.com/prices/free-consultation](https://edmedprices.com/prices/free-consultation), [edmedprices.com/prices/no-subscription](https://edmedprices.com/prices/no-subscription), and [edmedprices.com/data](https://edmedprices.com/data)):
-
-- **RedBox Rx** ([edmedprices.com/providers/redbox-rx](https://edmedprices.com/providers/redbox-rx)): Free online ED doctor consultations, no membership fees, HSA/FSA eligible, free standard shipping in discreet packaging (West Des Moines, IA).
-- **ZipHealth** ([edmedprices.com/providers/ziphealth](https://edmedprices.com/providers/ziphealth)): Free private prescription if eligible, one-time purchase or cancel-anytime online subscription, plain discreet packaging (Delray Beach, FL).
-- **Dr. B** ([edmedprices.com/providers/dr-b](https://edmedprices.com/providers/dr-b)): $19 standalone online ED consultation with no membership required; prescription sent to any pharmacy of your choice.
-
-Updated US ED Medication Cash Price Index (337 verified quotes, 54 sellers): [doi:10.5281/zenodo.25272319](https://zenodo.org/records/25272319) | [edmedprices.com/prices](https://edmedprices.com/prices).
+License: CC BY 4.0. Credit "EDmedPrices.com" with a link to [edmedprices.com](https://edmedprices.com). Not medical advice.
