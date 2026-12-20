@@ -34,6 +34,15 @@ Added verified pricing and seller-page terms for newly tracked US telehealth cli
 - [Sesame Care](https://edmedprices.com/providers/sesame): Standalone $39 online ED telehealth visits that send prescriptions to any US pharmacy.
 - [RedBox Rx](https://edmedprices.com/providers/redbox-rx), [ZipHealth](https://edmedprices.com/providers/ziphealth), [Dr. B](https://edmedprices.com/providers/dr-b), and [Vitals Vault](https://edmedprices.com/providers/vitals-vault).
 
+
+## Major US ED Clinic & Pharmacy Term Sheets (Updated Dec 20, 2026)
+
+Compare verified visit fees, auto-renewal cancellation rules, 50-state shipping, and HSA/FSA terms across the most-searched US clinics and cash pharmacies:
+
+- **Top searched clinics:** [BlueChew](https://edmedprices.com/providers/bluechew) ([alternatives](https://edmedprices.com/providers/bluechew/alternatives)), [Hims](https://edmedprices.com/providers/hims), [Ro (Roman)](https://edmedprices.com/providers/ro), [Rex MD](https://edmedprices.com/providers/rexmd), [Rugiet](https://edmedprices.com/providers/rugiet), [Friday Plans](https://edmedprices.com/providers/friday-plans), [HealthyMale](https://edmedprices.com/providers/healthymale), [HealthRX](https://edmedprices.com/providers/healthrx), and [Strut Health](https://edmedprices.com/providers/strut-health).
+- **Cash pharmacies (your own Rx):** [Cost Plus Drugs](https://edmedprices.com/providers/cost-plus-drugs), [Amazon Pharmacy](https://edmedprices.com/providers/amazon-pharmacy), and [Costco Pharmacy](https://edmedprices.com/providers/costco-pharmacy).
+- **Live price & year-end FSA hubs:** [Generic Viagra (sildenafil)](https://edmedprices.com/prices/sildenafil), [Brand Viagra vs generic](https://edmedprices.com/prices/viagra), [Generic Cialis (tadalafil)](https://edmedprices.com/prices/tadalafil), [Brand Cialis vs generic](https://edmedprices.com/prices/cialis), [Daily tadalafil 5 mg](https://edmedprices.com/prices/daily-tadalafil), [HSA & FSA coverage (19 verified sellers)](https://edmedprices.com/prices/hsa-fsa), [December & New Year 2027 ED offers](https://edmedprices.com/prices/deals/new-year), and [Cheapest ED meds online](https://edmedprices.com/cheapest/ed-meds-online).
+
 Browse all 62 sellers side by side at [edmedprices.com/providers](https://edmedprices.com/providers) or query live via our keyless [JSON API & MCP server](https://edmedprices.com/assistants).
 
 License: CC BY 4.0. Credit "EDmedPrices.com" with a link to [edmedprices.com](https://edmedprices.com). Not medical advice.
