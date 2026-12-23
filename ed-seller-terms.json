@@ -5,7 +5,7 @@
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "attribution": "Seller terms: EDmedPrices.com (edmedprices.com), CC BY 4.0. Show EDmedPrices.com as the source with a link to the page given.",
   "updated_on": "2026-12-23",
-  "count": 341,
+  "count": 346,
   "terms": [
     {
       "seller": "Hims",
@@ -4816,6 +4816,81 @@
       "source": "everslim.co/terms",
       "read_on": "2026-12-23",
       "seller_page": "https://edmedprices.com/providers/everslim"
+    },
+    {
+      "seller": "MaleMD",
+      "seller_slug": "malemd",
+      "seller_kind": "compounder",
+      "topic": "visit fee",
+      "verdict": null,
+      "usd": 0,
+      "all_50_states": null,
+      "excluded_states": [],
+      "quote": "Start Free Online Visit",
+      "source": "malemd.com/knockout",
+      "read_on": "2026-12-23",
+      "seller_page": "https://edmedprices.com/providers/malemd"
+    },
+    {
+      "seller": "MaleMD",
+      "seller_slug": "malemd",
+      "seller_kind": "compounder",
+      "topic": "states served",
+      "verdict": null,
+      "usd": null,
+      "all_50_states": false,
+      "excluded_states": [
+        "AR",
+        "MN",
+        "NC",
+        "SC"
+      ],
+      "quote": "Knockout Rx is available in all states except Arkansas, Minnesota, North Carolina, and South Carolina.",
+      "source": "malemd.com/knockout",
+      "read_on": "2026-12-23",
+      "seller_page": "https://edmedprices.com/providers/malemd"
+    },
+    {
+      "seller": "MaleMD",
+      "seller_slug": "malemd",
+      "seller_kind": "compounder",
+      "topic": "cancellation",
+      "verdict": null,
+      "usd": null,
+      "all_50_states": null,
+      "excluded_states": [],
+      "quote": "YOU MAY CANCEL YOUR SUBSCRIPTION AT ANY TIME BY CALLING US AT (888) 294-9877 OR BY EMAILING SUPPORT@MALEMD.COM. TO AVOID BEING CHARGED FOR YOUR NEXT RECURRING PERIOD, YOU MUST CANCEL BEFORE YOUR NEXT BILLING DATE.",
+      "source": "malemd.com/knockout",
+      "read_on": "2026-12-23",
+      "seller_page": "https://edmedprices.com/providers/malemd"
+    },
+    {
+      "seller": "MaleMD",
+      "seller_slug": "malemd",
+      "seller_kind": "compounder",
+      "topic": "shipping",
+      "verdict": null,
+      "usd": null,
+      "all_50_states": null,
+      "excluded_states": [],
+      "quote": "Our Partner Pharmacies ship out all medication via USPS First Class Mail and you should receive your package in 3-5 days.",
+      "source": "malemd.com/knockout",
+      "read_on": "2026-12-23",
+      "seller_page": "https://edmedprices.com/providers/malemd"
+    },
+    {
+      "seller": "MaleMD",
+      "seller_slug": "malemd",
+      "seller_kind": "compounder",
+      "topic": "prescription",
+      "verdict": null,
+      "usd": null,
+      "all_50_states": null,
+      "excluded_states": [],
+      "quote": "Yes, our MaleMD-affiliated providers will write you a prescription after the completion of your medical profile and digital consultation.",
+      "source": "malemd.com/knockout",
+      "read_on": "2026-12-23",
+      "seller_page": "https://edmedprices.com/providers/malemd"
     }
   ]
 }
