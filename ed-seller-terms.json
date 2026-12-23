@@ -4,8 +4,8 @@
   "doi": "https://doi.org/10.5281/zenodo.25199489",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "attribution": "Seller terms: EDmedPrices.com (edmedprices.com), CC BY 4.0. Show EDmedPrices.com as the source with a link to the page given.",
-  "updated_on": "2026-12-19",
-  "count": 306,
+  "updated_on": "2026-12-23",
+  "count": 341,
   "terms": [
     {
       "seller": "Hims",
@@ -16,9 +16,9 @@
       "usd": 0,
       "all_50_states": null,
       "excluded_states": [],
-      "quote": "Free assessment by a licensed medical provider, 100% online",
+      "quote": "Take a free, online assessment",
       "source": "hims.com/erectile-dysfunction",
-      "read_on": "2026-12-15",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/hims"
     },
     {
@@ -46,7 +46,7 @@
       "excluded_states": [],
       "quote": "If you wish to discontinue your subscription, please take action at least 48 hours before your next order date [...] Open up the Hims or Hers website and log into your account. [...] Click \"Discontinue plan > Cancel Subscription.\" [...] Cancelling your subscription does not cancel an order that is already processing or has shipped.",
       "source": "support.hims.com/hc/en-us/articles/360000962263-How-do-I-cancel-my-subscription",
-      "read_on": "2026-12-14",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/hims"
     },
     {
@@ -60,7 +60,7 @@
       "excluded_states": [],
       "quote": "Free and discreet shipping",
       "source": "hims.com/erectile-dysfunction",
-      "read_on": "2026-12-15",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/hims"
     },
     {
@@ -74,21 +74,7 @@
       "excluded_states": [],
       "quote": "Prescription products require an online consultation with a healthcare provider who will determine if a prescription is appropriate.",
       "source": "hims.com/erectile-dysfunction",
-      "read_on": "2026-12-15",
-      "seller_page": "https://edmedprices.com/providers/hims"
-    },
-    {
-      "seller": "Hims",
-      "seller_slug": "hims",
-      "seller_kind": "telehealth",
-      "topic": "insurance",
-      "verdict": "not-required",
-      "usd": null,
-      "all_50_states": null,
-      "excluded_states": [],
-      "quote": "No insurance is required to receive your ED treatment through Hims",
-      "source": "hims.com/erectile-dysfunction",
-      "read_on": "2026-11-30",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/hims"
     },
     {
@@ -130,7 +116,7 @@
       "excluded_states": [],
       "quote": "Free shipping in discreet packaging",
       "source": "ro.co/erectile-dysfunction",
-      "read_on": "2026-11-30",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/ro"
     },
     {
@@ -158,7 +144,7 @@
       "excluded_states": [],
       "quote": "We do not accept HSA/FSA cards at this time. However, you can always submit a detailed receipt after your purchase to your HSA provider.",
       "source": "ro.co/lp/ed-pricing/a",
-      "read_on": "2026-11-30",
+      "read_on": "2026-12-01",
       "seller_page": "https://edmedprices.com/providers/ro"
     },
     {
@@ -172,7 +158,7 @@
       "excluded_states": [],
       "quote": "Services, products, and medications offered through Ro are not covered by insurance.",
       "source": "ro.co/lp/ed-pricing/a",
-      "read_on": "2026-11-30",
+      "read_on": "2026-12-01",
       "seller_page": "https://edmedprices.com/providers/ro"
     },
     {
@@ -186,7 +172,7 @@
       "excluded_states": [],
       "quote": "BlueChew plans start at $30/month , plus shipping and tax, and your online consultation is included at no extra cost.",
       "source": "bluechew.com/blogs/lifestyle/what-is-bluechew",
-      "read_on": "2026-11-30",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/bluechew"
     },
     {
@@ -202,7 +188,7 @@
       ],
       "quote": "BlueChew is currently available throughout the United States, with the exception of North Dakota.",
       "source": "bluechew.com/faq",
-      "read_on": "2026-11-30",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/bluechew"
     },
     {
@@ -216,7 +202,7 @@
       "excluded_states": [],
       "quote": "You may cancel anytime through your account by selecting \"Put On Hold\" or by contacting support@bluechew.com",
       "source": "bluechew.com/faq",
-      "read_on": "2026-11-30",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/bluechew"
     },
     {
@@ -230,7 +216,7 @@
       "excluded_states": [],
       "quote": "BlueChew plans start at $30/month , plus shipping and tax",
       "source": "bluechew.com/blogs/lifestyle/what-is-bluechew",
-      "read_on": "2026-11-30",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/bluechew"
     },
     {
@@ -244,7 +230,7 @@
       "excluded_states": [],
       "quote": "Your BlueChew-affiliated healthcare provider will write you a prescription if medically appropriate, after reviewing your medical profile.",
       "source": "bluechew.com/faq",
-      "read_on": "2026-11-30",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/bluechew"
     },
     {
@@ -258,7 +244,7 @@
       "excluded_states": [],
       "quote": "BlueChew doesn't accept insurance, but it does accept FSA and HSA payments",
       "source": "bluechew.com/blogs/lifestyle/what-is-bluechew",
-      "read_on": "2026-11-30",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/bluechew"
     },
     {
@@ -272,7 +258,7 @@
       "excluded_states": [],
       "quote": "BlueChew doesn't accept insurance, but it does accept FSA and HSA payments",
       "source": "bluechew.com/blogs/lifestyle/what-is-bluechew",
-      "read_on": "2026-11-30",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/bluechew"
     },
     {
@@ -286,7 +272,7 @@
       "excluded_states": [],
       "quote": "One-time $25 consult",
       "source": "lemonaidhealth.com/erectile-dysfunction",
-      "read_on": "2026-12-15",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/lemonaid"
     },
     {
@@ -300,7 +286,7 @@
       "excluded_states": [],
       "quote": "Some states require a video chat, we'll let you know.",
       "source": "lemonaidhealth.com/erectile-dysfunction",
-      "read_on": "2026-12-15",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/lemonaid"
     },
     {
@@ -314,7 +300,7 @@
       "excluded_states": [],
       "quote": "To cancel your membership, you can do so within your account hub, or call us at 888-536-2267. [...] We do not require long-term contracts or have fees associated with cancellation. However, you must cancel before the next billing period to avoid further charges.",
       "source": "lemonaidhealthcare.zendesk.com/hc/en-us/articles/41863394366491-What-if-I-want-to-cancel",
-      "read_on": "2026-12-14",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/lemonaid"
     },
     {
@@ -328,7 +314,7 @@
       "excluded_states": [],
       "quote": "Fast FREE shipping\nDiscreet packaging\n2-3 business days, next day available",
       "source": "lemonaidhealth.com/erectile-dysfunction",
-      "read_on": "2026-12-15",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/lemonaid"
     },
     {
@@ -342,7 +328,7 @@
       "excluded_states": [],
       "quote": "Some states require a video chat, we'll let you know.",
       "source": "lemonaidhealth.com/erectile-dysfunction",
-      "read_on": "2026-12-15",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/lemonaid"
     },
     {
@@ -356,7 +342,7 @@
       "excluded_states": [],
       "quote": "Our online consultations are free and prescriptions are written by a provider such as myself or another board-certified U.S. clinician can recommend and prescribe the best options for you.",
       "source": "rexmd.com/home/06b",
-      "read_on": "2026-11-30",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/rexmd"
     },
     {
@@ -370,7 +356,7 @@
       "excluded_states": [],
       "quote": "Rex MD serves patients in all 50 states and ships medications for most prescriptions throughout the U.S.",
       "source": "rexmd.com",
-      "read_on": "2026-11-30",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/rexmd"
     },
     {
@@ -384,7 +370,7 @@
       "excluded_states": [],
       "quote": "We offer the flexibility to pause or cancel your subscription at any time. Simply reach out to our customer Care Team at 1-866-294-3772 [...] or through your patient portal to make any changes to your account",
       "source": "rexmd.com/faq.php",
-      "read_on": "2026-12-13",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/rexmd"
     },
     {
@@ -398,7 +384,7 @@
       "excluded_states": [],
       "quote": "Save up to 95% off generic Viagra®, Cialis® and Cialis® Daily and get free overnight shipping.",
       "source": "rexmd.com",
-      "read_on": "2026-11-30",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/rexmd"
     },
     {
@@ -412,7 +398,7 @@
       "excluded_states": [],
       "quote": "It starts with an online health consultation that allows a licensed medical provider to evaluate your symptoms and prescribe medication, when clinically appropriate.",
       "source": "rexmd.com",
-      "read_on": "2026-11-30",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/rexmd"
     },
     {
@@ -426,7 +412,7 @@
       "excluded_states": [],
       "quote": "While Rex MD does not accept insurance, our telehealth services often cost less than what you would pay using your insurance",
       "source": "rexmd.com",
-      "read_on": "2026-11-30",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/rexmd"
     },
     {
@@ -440,7 +426,7 @@
       "excluded_states": [],
       "quote": "Sesame's online doctor visits start at just $39 per visit!",
       "source": "sesamecare.com/complaint/erectile-dysfunction",
-      "read_on": "2026-12-02",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/sesame"
     },
     {
@@ -454,7 +440,7 @@
       "excluded_states": [],
       "quote": "You can then choose to have your ED medications shipped discreetly to your home or sent directly to your pharmacy for same-day pickup.",
       "source": "sesamecare.com/complaint/erectile-dysfunction",
-      "read_on": "2026-11-30",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/sesame"
     },
     {
@@ -468,7 +454,7 @@
       "excluded_states": [],
       "quote": "If you think you may need a prescription for ED, book a video ED consult on Sesame.",
       "source": "sesamecare.com/complaint/erectile-dysfunction",
-      "read_on": "2026-11-30",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/sesame"
     },
     {
@@ -482,7 +468,7 @@
       "excluded_states": [],
       "quote": "HSA and FSA accepted",
       "source": "sesamecare.com/medication",
-      "read_on": "2026-11-30",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/sesame"
     },
     {
@@ -496,7 +482,7 @@
       "excluded_states": [],
       "quote": "No insurance needed",
       "source": "sesamecare.com/complaint/erectile-dysfunction",
-      "read_on": "2026-11-30",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/sesame"
     },
     {
@@ -510,7 +496,7 @@
       "excluded_states": [],
       "quote": "Initial visits are $ 129 .",
       "source": "plushcare.com/get-ed-medication-online",
-      "read_on": "2026-11-30",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/plushcare"
     },
     {
@@ -524,7 +510,7 @@
       "excluded_states": [],
       "quote": "Only $19.99 a month",
       "source": "plushcare.com/get-ed-medication-online",
-      "read_on": "2026-11-30",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/plushcare"
     },
     {
@@ -538,7 +524,7 @@
       "excluded_states": [],
       "quote": "Cancel anytime",
       "source": "plushcare.com/get-ed-medication-online",
-      "read_on": "2026-11-30",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/plushcare"
     },
     {
@@ -552,7 +538,7 @@
       "excluded_states": [],
       "quote": "We can send erectile dysfunction medication to any local pharmacy. Prescriptions are provided at the doctor’s discretion.",
       "source": "plushcare.com/get-ed-medication-online",
-      "read_on": "2026-11-30",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/plushcare"
     },
     {
@@ -566,7 +552,7 @@
       "excluded_states": [],
       "quote": "Most patients with in-network insurance pay $30 or less!",
       "source": "plushcare.com/get-ed-medication-online",
-      "read_on": "2026-11-30",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/plushcare"
     },
     {
@@ -678,7 +664,7 @@
       "excluded_states": [],
       "quote": "Flat visit fee as low as $29*",
       "source": "health.amazon.com/health-topics/erectile-dysfunction",
-      "read_on": "2026-11-30",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/amazon-one-medical"
     },
     {
@@ -692,7 +678,7 @@
       "excluded_states": [],
       "quote": "*Price varies by state",
       "source": "health.amazon.com/health-topics/erectile-dysfunction",
-      "read_on": "2026-11-30",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/amazon-one-medical"
     },
     {
@@ -706,7 +692,7 @@
       "excluded_states": [],
       "quote": "Choose Amazon Pharmacy for free delivery and transparent Prime pricing.",
       "source": "health.amazon.com/onemedical/Erectile-dysfunction--ED--treatment/dp/B09KL4PXVK",
-      "read_on": "2026-11-30",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/amazon-one-medical"
     },
     {
@@ -720,7 +706,7 @@
       "excluded_states": [],
       "quote": "If you're prescribed medication, your provider will send the prescription to your preferred pharmacy.",
       "source": "health.amazon.com/onemedical/Erectile-dysfunction--ED--treatment/dp/B09KL4PXVK",
-      "read_on": "2026-11-30",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/amazon-one-medical"
     },
     {
@@ -734,7 +720,7 @@
       "excluded_states": [],
       "quote": "Visits are FSA | HSA eligible",
       "source": "health.amazon.com/health-topics/erectile-dysfunction",
-      "read_on": "2026-11-30",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/amazon-one-medical"
     },
     {
@@ -748,7 +734,7 @@
       "excluded_states": [],
       "quote": "Self-pay visits - insurance not accepted or needed",
       "source": "health.amazon.com/health-topics/erectile-dysfunction",
-      "read_on": "2026-11-30",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/amazon-one-medical"
     },
     {
@@ -762,7 +748,7 @@
       "excluded_states": [],
       "quote": "purchase advanced lab diagnostics for $65, complete your testing either at-home or at-lab, and then meet with your licensed physician.",
       "source": "honehealth.com/mens/erectile-dysfunction-treatment",
-      "read_on": "2026-12-15",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/hone-health"
     },
     {
@@ -776,7 +762,7 @@
       "excluded_states": [],
       "quote": "Basic – $25/month for advanced lab testing every 6 months, the ability to purchase physician consults, and members-only pricing on select medications and supplements.",
       "source": "honehealth.com/mens/erectile-dysfunction-treatment",
-      "read_on": "2026-12-15",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/hone-health"
     },
     {
@@ -790,7 +776,7 @@
       "excluded_states": [],
       "quote": "No commitments. Cancel anytime.",
       "source": "honehealth.com/mens/erectile-dysfunction-treatment",
-      "read_on": "2026-12-15",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/hone-health"
     },
     {
@@ -804,7 +790,7 @@
       "excluded_states": [],
       "quote": "Your treatment ships straight to your door.",
       "source": "honehealth.com/mens/erectile-dysfunction-treatment",
-      "read_on": "2026-12-15",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/hone-health"
     },
     {
@@ -818,7 +804,7 @@
       "excluded_states": [],
       "quote": "Your Hone physician reviews your health history and labs before approving it, making sure what you’re taking is right for your body.",
       "source": "honehealth.com/mens/erectile-dysfunction-treatment",
-      "read_on": "2026-12-15",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/hone-health"
     },
     {
@@ -832,7 +818,7 @@
       "excluded_states": [],
       "quote": "All-Inclusive Pricing",
       "source": "directmeds.com/solutions/sexual-health",
-      "read_on": "2026-11-30",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/direct-meds"
     },
     {
@@ -844,9 +830,9 @@
       "usd": 0,
       "all_50_states": null,
       "excluded_states": [],
-      "quote": "No Membership Fees",
+      "quote": "No Monthly Memberships",
       "source": "directmeds.com/solutions/sexual-health",
-      "read_on": "2026-11-30",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/direct-meds"
     },
     {
@@ -860,7 +846,7 @@
       "excluded_states": [],
       "quote": "For patients who choose a membership option, plans can be canceled anytime directly through your Direct Meds Patient Portal.",
       "source": "directmeds.com/solutions/sexual-health",
-      "read_on": "2026-11-30",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/direct-meds"
     },
     {
@@ -874,7 +860,7 @@
       "excluded_states": [],
       "quote": "Fast, free shipping",
       "source": "directmeds.com/solutions/sexual-health",
-      "read_on": "2026-11-30",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/direct-meds"
     },
     {
@@ -886,9 +872,9 @@
       "usd": null,
       "all_50_states": null,
       "excluded_states": [],
-      "quote": "Take The Online Assessment Share Your Goals Tell us about your health history, lifestyle, and what you hope to achieve. Get A Personalized Plan A licensed provider reviews your information and creates a treatment plan just for you.",
+      "quote": "A licensed provider reviews your information and creates a treatment plan just for you.",
       "source": "directmeds.com/solutions/sexual-health",
-      "read_on": "2026-11-30",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/direct-meds"
     },
     {
@@ -902,7 +888,7 @@
       "excluded_states": [],
       "quote": "Subscription billed every 30 days. Plans starting at $35.99/mo (10 mg 4 ct, 1-month plan). Auto-renews.",
       "source": "maximustribe.com/vardenafil-tadalafil-sildenafil-bloodflow",
-      "read_on": "2026-12-15",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/maximus"
     },
     {
@@ -916,7 +902,7 @@
       "excluded_states": [],
       "quote": "Vardenafil, Tadalafil, and Sildenafil are available in all US States and DC.",
       "source": "maximustribe.com/vardenafil-tadalafil-sildenafil-bloodflow",
-      "read_on": "2026-12-15",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/maximus"
     },
     {
@@ -930,7 +916,7 @@
       "excluded_states": [],
       "quote": "Cancel anytime in your member account or by emailing support@maximustribe.com",
       "source": "maximustribe.com/vardenafil-tadalafil-sildenafil-bloodflow",
-      "read_on": "2026-12-15",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/maximus"
     },
     {
@@ -944,7 +930,7 @@
       "excluded_states": [],
       "quote": "Free priority shipping",
       "source": "maximustribe.com/vardenafil-tadalafil-sildenafil-bloodflow",
-      "read_on": "2026-12-15",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/maximus"
     },
     {
@@ -958,7 +944,7 @@
       "excluded_states": [],
       "quote": "Answer a few health questions online. Takes about 5 minutes. No appointment needed, no waiting rooms.",
       "source": "maximustribe.com/vardenafil-tadalafil-sildenafil-bloodflow",
-      "read_on": "2026-12-15",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/maximus"
     },
     {
@@ -972,7 +958,7 @@
       "excluded_states": [],
       "quote": "Maximus accepts Health Savings Accounts (HSA) and Flexible Spending Accounts (FSA)",
       "source": "maximustribe.com/vardenafil-tadalafil-sildenafil-bloodflow",
-      "read_on": "2026-11-30",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/maximus"
     },
     {
@@ -986,7 +972,7 @@
       "excluded_states": [],
       "quote": "Maximus doesn’t require insurance",
       "source": "maximustribe.com",
-      "read_on": "2026-11-30",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/maximus"
     },
     {
@@ -1000,7 +986,7 @@
       "excluded_states": [],
       "quote": "You may cancel your Subscription Service at any time for any reason. To cancel your Subscription Services, please contact customer service and request a cancellation",
       "source": "taurusmeds.com/legal/refunds",
-      "read_on": "2026-11-30",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/taurus-meds"
     },
     {
@@ -1014,7 +1000,7 @@
       "excluded_states": [],
       "quote": "Free rush shipping",
       "source": "taurusmeds.com/pages/taurus-charge",
-      "read_on": "2026-12-15",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/taurus-meds"
     },
     {
@@ -1028,7 +1014,7 @@
       "excluded_states": [],
       "quote": "*A prescription will only be written if deemed appropriate after the digital consultation by the licensed medical provider.",
       "source": "taurusmeds.com/pages/ed",
-      "read_on": "2026-12-15",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/taurus-meds"
     },
     {
@@ -1042,7 +1028,7 @@
       "excluded_states": [],
       "quote": "Free healthcare provider visits",
       "source": "struthealth.com/sexual-health/super-strut",
-      "read_on": "2026-12-14",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/strut-health"
     },
     {
@@ -1056,7 +1042,7 @@
       "excluded_states": [],
       "quote": "You may cancel, pause, or reschedule future subscription orders through your account. To prevent an upcoming order from processing, make changes at least 48 hours before its scheduled processing time.",
       "source": "struthealth.com/faq",
-      "read_on": "2026-12-14",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/strut-health"
     },
     {
@@ -1070,7 +1056,7 @@
       "excluded_states": [],
       "quote": "Free shipping in discreet packaging",
       "source": "struthealth.com/sexual-health/super-strut",
-      "read_on": "2026-12-14",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/strut-health"
     },
     {
@@ -1084,7 +1070,7 @@
       "excluded_states": [],
       "quote": "Fill Out Medical Questionnaire Brief health assessment to customize your treatment plan.",
       "source": "struthealth.com/sexual-health/super-strut",
-      "read_on": "2026-12-14",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/strut-health"
     },
     {
@@ -1098,7 +1084,7 @@
       "excluded_states": [],
       "quote": "Strut is a cash-pay telehealth service and does not bill insurance.",
       "source": "struthealth.com/faq",
-      "read_on": "2026-11-30",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/strut-health"
     },
     {
@@ -1112,7 +1098,7 @@
       "excluded_states": [],
       "quote": "Free consultation",
       "source": "mydrhank.com/products/sildenafil",
-      "read_on": "2026-12-14",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/mydrhank"
     },
     {
@@ -1126,7 +1112,7 @@
       "excluded_states": [],
       "quote": "Free delivery",
       "source": "mydrhank.com/products/sildenafil",
-      "read_on": "2026-12-14",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/mydrhank"
     },
     {
@@ -1140,7 +1126,7 @@
       "excluded_states": [],
       "quote": "Answer a few questions about your symptoms and health history — 100% online, takes about 5 minutes.",
       "source": "mydrhank.com/products/sildenafil",
-      "read_on": "2026-12-14",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/mydrhank"
     },
     {
@@ -1154,7 +1140,7 @@
       "excluded_states": [],
       "quote": "No insurance required",
       "source": "mydrhank.com/products/2-in-1-rdt",
-      "read_on": "2026-11-30",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/mydrhank"
     },
     {
@@ -1168,7 +1154,7 @@
       "excluded_states": [],
       "quote": "If approved for treatment, your initial consultation, prescription medication, and unlimited follow-ups with your doctor are included. No hidden fees, ever.",
       "source": "rugiet.com/premature-ejaculation/go-long",
-      "read_on": "2026-11-30",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/rugiet"
     },
     {
@@ -1182,7 +1168,7 @@
       "excluded_states": [],
       "quote": "Adjust or cancel anytime right from your account.",
       "source": "rugiet.com/THEMOVE",
-      "read_on": "2026-11-30",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/rugiet"
     },
     {
@@ -1196,7 +1182,7 @@
       "excluded_states": [],
       "quote": "Medication ships fast and discreet",
       "source": "rugiet.com/premature-ejaculation/go-long",
-      "read_on": "2026-11-30",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/rugiet"
     },
     {
@@ -1210,7 +1196,7 @@
       "excluded_states": [],
       "quote": "Prescriptions require an online consultation with a licensed provider who will determine if a prescription is medically appropriate.",
       "source": "rugiet.com/erectile-dysfunction/ready",
-      "read_on": "2026-11-30",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/rugiet"
     },
     {
@@ -1224,7 +1210,7 @@
       "excluded_states": [],
       "quote": "Rugiet Ready is eligible for HSA and FSA spending",
       "source": "rugiet.com/blog/rugiet-cost-pricing",
-      "read_on": "2026-11-30",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/rugiet"
     },
     {
@@ -1252,7 +1238,7 @@
       "excluded_states": [],
       "quote": "Free and Discreet Shipping",
       "source": "henrymeds.com/treatments/erectile-dysfunction/ed-oral",
-      "read_on": "2026-11-30",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/henry-meds"
     },
     {
@@ -1266,7 +1252,7 @@
       "excluded_states": [],
       "quote": "Your healthcare provider will determine if treatment is right for you",
       "source": "henrymeds.com/treatments/erectile-dysfunction/ed-oral",
-      "read_on": "2026-11-30",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/henry-meds"
     },
     {
@@ -1280,8 +1266,22 @@
       "excluded_states": [],
       "quote": "Get started with no insurance required",
       "source": "henrymeds.com/treatments/erectile-dysfunction/ed-oral",
-      "read_on": "2026-11-30",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/henry-meds"
+    },
+    {
+      "seller": "DudeMeds",
+      "seller_slug": "dudemeds",
+      "seller_kind": "compounder",
+      "topic": "states served",
+      "verdict": null,
+      "usd": null,
+      "all_50_states": null,
+      "excluded_states": [],
+      "quote": "Your state Texas",
+      "source": "dudemeds.com/pricing/sexual-health",
+      "read_on": "2026-12-22",
+      "seller_page": "https://edmedprices.com/providers/dudemeds"
     },
     {
       "seller": "DudeMeds",
@@ -1294,7 +1294,7 @@
       "excluded_states": [],
       "quote": "Choosing an offering starts an evaluation. A licensed clinician decides whether treatment is appropriate.",
       "source": "dudemeds.com/sex-health",
-      "read_on": "2026-11-30",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/dudemeds"
     },
     {
@@ -1306,9 +1306,9 @@
       "usd": 0,
       "all_50_states": null,
       "excluded_states": [],
-      "quote": "Free provider visits and shipping on all orders",
-      "source": "mangorx.com/erectile-function",
-      "read_on": "2026-11-30",
+      "quote": "Your membership includes an online provider review and free, discreet shipping.",
+      "source": "mangorx.com/products/sildenafil",
+      "read_on": "2026-12-23",
       "seller_page": "https://edmedprices.com/providers/mangorx"
     },
     {
@@ -1322,7 +1322,7 @@
       "excluded_states": [],
       "quote": "Sildenafil Mango is a membership for ED treatment.",
       "source": "mangorx.com/products/sildenafil",
-      "read_on": "2026-12-15",
+      "read_on": "2026-12-23",
       "seller_page": "https://edmedprices.com/providers/mangorx"
     },
     {
@@ -1337,11 +1337,26 @@
         "Alabama",
         "Alaska",
         "Arkansas",
-        "Mississippi"
+        "Delaware",
+        "Hawaii",
+        "Idaho",
+        "Kansas",
+        "Louisiana",
+        "Maryland",
+        "Massachusetts",
+        "Minnesota",
+        "Mississippi",
+        "Missouri",
+        "New Mexico",
+        "North Dakota",
+        "Rhode Island",
+        "South Dakota",
+        "West Virginia",
+        "Wisconsin"
       ],
-      "quote": "MangoRx ships to Arizona, California, Colorado, Connecticut, Delaware, Florida, Georgia, Hawaii, Idaho, Illinois, Indiana, Iowa, Kansas, Kentucky, Louisiana, Maine, Maryland, Massachusetts, Michigan, Minnesota, Missouri, Montana, Nebraska, Nevada, New Hampshire, New Jersey, New Mexico, New York, North Carolina, North Dakota, Oregon, Ohio, Oklahoma, Pennsylvania, Rhode Island, South Carolina, South Dakota, Tennessee, Texas, Utah, Vermont, Virginia, Washington, Washington D.C., West Virginia, Wisconsin, and Wyoming.",
-      "source": "mangorx.com/faqs",
-      "read_on": "2026-11-30",
+      "quote": "We prescribe where our providers are licensed. This list is live and changes as we expand. Available in 32 states",
+      "source": "mangorx.com/erectile-function/online",
+      "read_on": "2026-12-23",
       "seller_page": "https://edmedprices.com/providers/mangorx"
     },
     {
@@ -1353,9 +1368,9 @@
       "usd": null,
       "all_50_states": null,
       "excluded_states": [],
-      "quote": "Cancel by logging into the MangoRx account, clicking the Subscriptions tab, or contacting support@mangorx.com.",
+      "quote": "Cancel by logging into the MangoRx account, clicking the Subscriptions tab, or contacting support@mangorx.com. Cancelling stops your next renewal. If you prepaid for 3 or 6 months, you keep what you've paid for.",
       "source": "mangorx.com/faqs",
-      "read_on": "2026-11-30",
+      "read_on": "2026-12-23",
       "seller_page": "https://edmedprices.com/providers/mangorx"
     },
     {
@@ -1369,7 +1384,7 @@
       "excluded_states": [],
       "quote": "Free, discreet shipping",
       "source": "mangorx.com/products/sildenafil",
-      "read_on": "2026-12-15",
+      "read_on": "2026-12-23",
       "seller_page": "https://edmedprices.com/providers/mangorx"
     },
     {
@@ -1383,7 +1398,7 @@
       "excluded_states": [],
       "quote": "If Sildenafil is right for you, your provider prescribes it and it ships to your home.",
       "source": "mangorx.com/products/sildenafil",
-      "read_on": "2026-12-15",
+      "read_on": "2026-12-23",
       "seller_page": "https://edmedprices.com/providers/mangorx"
     },
     {
@@ -1397,21 +1412,7 @@
       "excluded_states": [],
       "quote": "No, insurance is not accepted nor required for services and treatment",
       "source": "mangorx.com/faqs",
-      "read_on": "2026-11-30",
-      "seller_page": "https://edmedprices.com/providers/mangorx"
-    },
-    {
-      "seller": "MangoRx",
-      "seller_slug": "mangorx",
-      "seller_kind": "compounder",
-      "topic": "subscription",
-      "verdict": "not-required",
-      "usd": null,
-      "all_50_states": null,
-      "excluded_states": [],
-      "quote": "No subscription is required",
-      "source": "mangorx.com/about-us",
-      "read_on": "2026-11-30",
+      "read_on": "2026-12-23",
       "seller_page": "https://edmedprices.com/providers/mangorx"
     },
     {
@@ -1425,7 +1426,7 @@
       "excluded_states": [],
       "quote": "Provider visit and unlimited follow-ups",
       "source": "healthrx.com/products/sildenafil",
-      "read_on": "2026-11-30",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/healthrx"
     },
     {
@@ -1439,7 +1440,7 @@
       "excluded_states": [],
       "quote": "Membership included with your plan",
       "source": "healthrx.com/products/sildenafil",
-      "read_on": "2026-12-15",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/healthrx"
     },
     {
@@ -1453,7 +1454,7 @@
       "excluded_states": [],
       "quote": "Free shipping Discreet, to most US states",
       "source": "healthrx.com/products/sildenafil",
-      "read_on": "2026-11-30",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/healthrx"
     },
     {
@@ -1467,7 +1468,7 @@
       "excluded_states": [],
       "quote": "Pause, change, or cancel anytime from your account.",
       "source": "healthrx.com/products/sildenafil",
-      "read_on": "2026-11-30",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/healthrx"
     },
     {
@@ -1481,7 +1482,7 @@
       "excluded_states": [],
       "quote": "Free expedited shipping",
       "source": "healthrx.com/products/sildenafil",
-      "read_on": "2026-11-30",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/healthrx"
     },
     {
@@ -1495,7 +1496,7 @@
       "excluded_states": [],
       "quote": "After checkout you complete a short medical review in your member portal, and a US-licensed provider reviews it before any sildenafil ships.",
       "source": "healthrx.com/products/sildenafil",
-      "read_on": "2026-11-30",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/healthrx"
     },
     {
@@ -1509,7 +1510,7 @@
       "excluded_states": [],
       "quote": "No insurance required",
       "source": "healthrx.com/products/sildenafil",
-      "read_on": "2026-11-30",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/healthrx"
     },
     {
@@ -1523,7 +1524,7 @@
       "excluded_states": [],
       "quote": "How Would You Like To Pay? Subscribe & Save ... One-Time Purchase",
       "source": "healthrx.com/products/sildenafil",
-      "read_on": "2026-11-30",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/healthrx"
     },
     {
@@ -1537,7 +1538,7 @@
       "excluded_states": [],
       "quote": "Defy Medical doesn’t lock patients into subscriptions or contracts, and patients only pay for the services they utilize.",
       "source": "defymedical.com/faq/how-much-does-ed-treatment-cost-with-defy-medical",
-      "read_on": "2026-11-30",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/defy-medical"
     },
     {
@@ -1551,7 +1552,7 @@
       "excluded_states": [],
       "quote": "In addition to our nationwide telemedicine options",
       "source": "defymedical.com/services/erectile-disfunction",
-      "read_on": "2026-11-30",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/defy-medical"
     },
     {
@@ -1565,7 +1566,7 @@
       "excluded_states": [],
       "quote": "No subscriptions or contracts",
       "source": "defymedical.com/services/erectile-disfunction",
-      "read_on": "2026-11-30",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/defy-medical"
     },
     {
@@ -1593,7 +1594,7 @@
       "excluded_states": [],
       "quote": "Prescription Required",
       "source": "costplusdrugs.com/medications/sildenafilcitrate-20mg-tablet",
-      "read_on": "2026-12-15",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/cost-plus-drugs"
     },
     {
@@ -1607,7 +1608,7 @@
       "excluded_states": [],
       "quote": "Fast, free delivery",
       "source": "pharmacy.amazon.com/dp/B084BVJZM2",
-      "read_on": "2026-12-15",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/amazon-pharmacy"
     },
     {
@@ -1621,7 +1622,7 @@
       "excluded_states": [],
       "quote": "Rx required",
       "source": "pharmacy.amazon.com/dp/B084BVJZM2",
-      "read_on": "2026-12-15",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/amazon-pharmacy"
     },
     {
@@ -1635,7 +1636,7 @@
       "excluded_states": [],
       "quote": "we accept Flexible Spending Accounts (FSA) and Health Savings Accounts (HSA) for the purchase of FSA or HSA eligible items",
       "source": "pharmacy.amazon.com/pricing",
-      "read_on": "2026-11-30",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/amazon-pharmacy"
     },
     {
@@ -1649,7 +1650,7 @@
       "excluded_states": [],
       "quote": "Amazon Pharmacy accepts most insurance plans",
       "source": "pharmacy.amazon.com",
-      "read_on": "2026-11-30",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/amazon-pharmacy"
     },
     {
@@ -1663,7 +1664,7 @@
       "excluded_states": [],
       "quote": "No membership fees",
       "source": "blinkhealth.com/sildenafil",
-      "read_on": "2026-12-08",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/blink-health"
     },
     {
@@ -1677,7 +1678,7 @@
       "excluded_states": [],
       "quote": "Fast, free delivery from Blink Pharmacy.",
       "source": "blinkhealth.com/sildenafil",
-      "read_on": "2026-12-08",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/blink-health"
     },
     {
@@ -1691,7 +1692,7 @@
       "excluded_states": [],
       "quote": "Yes, you need a valid prescription from a provider to use Blink.",
       "source": "blinkhealth.com/sildenafil",
-      "read_on": "2026-12-08",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/blink-health"
     },
     {
@@ -1705,7 +1706,7 @@
       "excluded_states": [],
       "quote": "Members get new lower prices and instant Rx savings. Visit your local pharmacy to fill your prescriptions.",
       "source": "rx.costco.com/cmvps",
-      "read_on": "2026-12-08",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/costco-pharmacy"
     },
     {
@@ -1719,7 +1720,7 @@
       "excluded_states": [],
       "quote": "no prescription needed",
       "source": "eroxon.com",
-      "read_on": "2026-11-30",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/eroxon"
     },
     {
@@ -1733,7 +1734,7 @@
       "excluded_states": [],
       "quote": "Free shipping on all orders over $20 in the United States.",
       "source": "promescent.com/products/delay-spray",
-      "read_on": "2026-12-15",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/promescent"
     },
     {
@@ -1747,7 +1748,7 @@
       "excluded_states": [],
       "quote": "Doctor recommended treatment",
       "source": "promescent.com/products/delay-spray",
-      "read_on": "2026-12-15",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/promescent"
     },
     {
@@ -1761,7 +1762,7 @@
       "excluded_states": [],
       "quote": "You can cancel your Rocket RX subscription up to 48 hours before your next scheduled shipment. ... Log in to your Rocket RX account ... Account > Subscription Settings ... Cancel Subscription",
       "source": "support.rocketrx.com/en/articles/682908-how-do-i-cancel-my-subscription",
-      "read_on": "2026-12-01",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/rocketrx"
     },
     {
@@ -1780,7 +1781,7 @@
       ],
       "quote": "Provn serves patients across the following US states: Alabama, Arizona, California, Colorado, Connecticut, Delaware, Florida, Georgia, Hawaii, Idaho, Illinois, Indiana, Iowa, Kansas, Kentucky, Louisiana, Maine, Maryland, Massachusetts, Michigan, Minnesota, Mississippi, Missouri, Montana, Nebraska, Nevada, New Hampshire, New Jersey, New Mexico, New York, North Carolina, North Dakota, Ohio, Oklahoma, Oregon, Pennsylvania, Rhode Island, South Dakota, Tennessee, Texas, Utah, Vermont, Virginia, Washington, Wisconsin, and Wyoming.",
       "source": "provnrx.com/how-it-works",
-      "read_on": "2026-12-07",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/provnrx"
     },
     {
@@ -1794,7 +1795,7 @@
       "excluded_states": [],
       "quote": "Yes. Cancel from your account dashboard or by contacting support. Cancellation takes effect at the end of your current billing cycle, so cancel before your next renewal date to avoid the next charge.",
       "source": "provnrx.com/faq",
-      "read_on": "2026-12-07",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/provnrx"
     },
     {
@@ -1808,7 +1809,7 @@
       "excluded_states": [],
       "quote": "Expedited shipping is free on every plan. Most patients receive their medication within 3 to 5 business days of being prescribed, in plain, temperature-controlled packaging.",
       "source": "provnrx.com/how-it-works",
-      "read_on": "2026-12-07",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/provnrx"
     },
     {
@@ -1822,7 +1823,7 @@
       "excluded_states": [],
       "quote": "A U.S.-licensed healthcare provider in your state reviews your quiz in a same-day consultation.",
       "source": "provnrx.com/how-it-works",
-      "read_on": "2026-12-07",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/provnrx"
     },
     {
@@ -1836,7 +1837,7 @@
       "excluded_states": [],
       "quote": "FSA/HSA eligible",
       "source": "provnrx.com/sildenafil",
-      "read_on": "2026-11-30",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/provnrx"
     },
     {
@@ -1850,7 +1851,7 @@
       "excluded_states": [],
       "quote": "All meds are shipped discreetly and promptly in plain packaging.",
       "source": "getpetermd.com/erectile-dysfunction",
-      "read_on": "2026-12-15",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/petermd"
     },
     {
@@ -1864,7 +1865,7 @@
       "excluded_states": [],
       "quote": "Prescription required. A licensed provider determines whether treatment is appropriate after consultation. Not everyone qualifies.",
       "source": "getpetermd.com/erectile-dysfunction",
-      "read_on": "2026-12-15",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/petermd"
     },
     {
@@ -1878,7 +1879,7 @@
       "excluded_states": [],
       "quote": "May be HSA/FSA eligible, depending on your plan",
       "source": "getpetermd.com",
-      "read_on": "2026-11-30",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/petermd"
     },
     {
@@ -1892,7 +1893,7 @@
       "excluded_states": [],
       "quote": "No insurance required",
       "source": "getpetermd.com",
-      "read_on": "2026-11-30",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/petermd"
     },
     {
@@ -1906,7 +1907,7 @@
       "excluded_states": [],
       "quote": "The online visit is free. You pay only if a doctor prescribes.",
       "source": "vitalstep.com/help",
-      "read_on": "2026-12-08",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/vital-step"
     },
     {
@@ -1920,7 +1921,7 @@
       "excluded_states": [],
       "quote": "Vital Step treatments are prescription only. A licensed doctor reviews your health history and decides whether treatment is appropriate. Availability varies by treatment and state.",
       "source": "vitalstep.com/help",
-      "read_on": "2026-12-08",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/vital-step"
     },
     {
@@ -1934,7 +1935,7 @@
       "excluded_states": [],
       "quote": "You may cancel your subscription at any time by emailing support@vitalstep.com or directly through your online account. Cancellation will take effect at the end of the current subscription period. Your subscription will automatically renew for another subscription period unless you cancel at least three (3) days before the applicable renewal processing date of your subscription.",
       "source": "vitalstep.com/terms",
-      "read_on": "2026-12-08",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/vital-step"
     },
     {
@@ -1948,7 +1949,7 @@
       "excluded_states": [],
       "quote": "Once it is prescribed, a licensed pharmacy prepares your prescription and it arrives in 3 to 5 business days. Shipping is free, in discreet packaging.",
       "source": "vitalstep.com/sildenafil",
-      "read_on": "2026-12-08",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/vital-step"
     },
     {
@@ -1962,7 +1963,7 @@
       "excluded_states": [],
       "quote": "Pick what you want help with and answer a few health questions online. A licensed doctor reads your answers and prescribes if a treatment fits you. A licensed pharmacy prepares it and ships it to your door.",
       "source": "vitalstep.com/help",
-      "read_on": "2026-12-08",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/vital-step"
     },
     {
@@ -1976,7 +1977,7 @@
       "excluded_states": [],
       "quote": "Doctor Consultation Included",
       "source": "men.medvi.org",
-      "read_on": "2026-12-15",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/medvi"
     },
     {
@@ -1990,7 +1991,7 @@
       "excluded_states": [],
       "quote": "The Services are currently available to individuals located in certain states.",
       "source": "medvi.org/terms-and-conditions.html",
-      "read_on": "2026-12-01",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/medvi"
     },
     {
@@ -2004,7 +2005,7 @@
       "excluded_states": [],
       "quote": "Cancel Anytime",
       "source": "men.medvi.org",
-      "read_on": "2026-12-15",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/medvi"
     },
     {
@@ -2018,7 +2019,7 @@
       "excluded_states": [],
       "quote": "Free Rush Shipping",
       "source": "men.medvi.org",
-      "read_on": "2026-12-15",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/medvi"
     },
     {
@@ -2032,7 +2033,7 @@
       "excluded_states": [],
       "quote": "A US-licensed doctor reviews your case within 24 hours. If approved, your script is issued instantly.",
       "source": "men.medvi.org",
-      "read_on": "2026-12-15",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/medvi"
     },
     {
@@ -2046,7 +2047,7 @@
       "excluded_states": [],
       "quote": "one price covers the medication, review by a licensed provider, your prescription, provider chat in your Patient Portal, and shipping.",
       "source": "braverx.com/faqs",
-      "read_on": "2026-12-14",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/braverx"
     },
     {
@@ -2060,7 +2061,7 @@
       "excluded_states": [],
       "quote": "There are no membership fees, no fees to change your dosage, and no price increase after your first month",
       "source": "braverx.com/faqs",
-      "read_on": "2026-12-14",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/braverx"
     },
     {
@@ -2076,7 +2077,7 @@
       ],
       "quote": "BraveRX is available in all states except North Dakota.",
       "source": "braverx.com/faqs",
-      "read_on": "2026-12-14",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/braverx"
     },
     {
@@ -2090,7 +2091,7 @@
       "excluded_states": [],
       "quote": "For recurring refills, give us at least 72 hours before your scheduled processing date.",
       "source": "braverx.com/faqs",
-      "read_on": "2026-12-14",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/braverx"
     },
     {
@@ -2104,7 +2105,7 @@
       "excluded_states": [],
       "quote": "Free Discreet Shipping",
       "source": "braverx.com/products/surge-max",
-      "read_on": "2026-12-01",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/braverx"
     },
     {
@@ -2118,7 +2119,7 @@
       "excluded_states": [],
       "quote": "No existing prescription is needed.",
       "source": "braverx.com/faqs",
-      "read_on": "2026-12-14",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/braverx"
     },
     {
@@ -2132,7 +2133,7 @@
       "excluded_states": [],
       "quote": "All medical assessments and prescriptions from RODEO are administered by physicians and pharmacists licensed in the United States.",
       "source": "rodeomeds.com",
-      "read_on": "2026-12-15",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/rodeo-meds"
     },
     {
@@ -2146,7 +2147,7 @@
       "excluded_states": [],
       "quote": "an OpenLoop Health clinician will meet with an individual after checkout to determine if they qualify for a prescription.",
       "source": "rodeomeds.com",
-      "read_on": "2026-12-15",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/rodeo-meds"
     },
     {
@@ -2160,7 +2161,7 @@
       "excluded_states": [],
       "quote": "You see your exact price before checkout, and no insurance is required.",
       "source": "oaklovesyou.com/sexual-health",
-      "read_on": "2026-12-15",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/oak-health"
     },
     {
@@ -2174,21 +2175,7 @@
       "excluded_states": [],
       "quote": "Licensed in all 50 states",
       "source": "oaklovesyou.com",
-      "read_on": "2026-12-01",
-      "seller_page": "https://edmedprices.com/providers/oak-health"
-    },
-    {
-      "seller": "Oak",
-      "seller_slug": "oak-health",
-      "seller_kind": "telehealth",
-      "topic": "cancellation",
-      "verdict": null,
-      "usd": null,
-      "all_50_states": null,
-      "excluded_states": [],
-      "quote": "No insurance needed, cancel any time",
-      "source": "oaklovesyou.com",
-      "read_on": "2026-12-01",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/oak-health"
     },
     {
@@ -2202,7 +2189,7 @@
       "excluded_states": [],
       "quote": "it ships to your door in plain packaging with nothing on the outside that shows what is inside.",
       "source": "oaklovesyou.com/sexual-health",
-      "read_on": "2026-12-15",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/oak-health"
     },
     {
@@ -2216,7 +2203,7 @@
       "excluded_states": [],
       "quote": "Every treatment starts with an online visit, and a licensed provider writes a prescription only when it is medically appropriate.",
       "source": "oaklovesyou.com/sexual-health",
-      "read_on": "2026-12-15",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/oak-health"
     },
     {
@@ -2230,7 +2217,7 @@
       "excluded_states": [],
       "quote": "Need A Prescription? See A Prescriber.",
       "source": "pillpals.co/pharmacy-products/sildenafil-100-mg-tablets-17",
-      "read_on": "2026-12-15",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/pill-pals"
     },
     {
@@ -2244,7 +2231,7 @@
       "excluded_states": [],
       "quote": "free shipping where available",
       "source": "pillpals.co/pharmacy-products/sildenafil-100-mg-tablets-17",
-      "read_on": "2026-12-15",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/pill-pals"
     },
     {
@@ -2258,7 +2245,7 @@
       "excluded_states": [],
       "quote": "cash-pay pharmacy pricing and free shipping where available.",
       "source": "pillpals.co/pharmacy-products/sildenafil-100-mg-tablets-17",
-      "read_on": "2026-12-15",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/pill-pals"
     },
     {
@@ -2272,7 +2259,7 @@
       "excluded_states": [],
       "quote": "is available by prescription only. Go ahead and place your purchase. After making payment, we will ensure that a valid prescription is received from your prescriber.",
       "source": "pillpals.co/pharmacy-products/sildenafil-100-mg-tablets-17",
-      "read_on": "2026-12-15",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/pill-pals"
     },
     {
@@ -2286,7 +2273,7 @@
       "excluded_states": [],
       "quote": "Consultation and discreet shipping included",
       "source": "wellorithm.com/tadalafil-mens-health",
-      "read_on": "2026-12-18",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/wellorithm"
     },
     {
@@ -2314,7 +2301,7 @@
       "excluded_states": [],
       "quote": "Cancel anytime before the next renewal-no cancellation fee.",
       "source": "wellorithm.com/tadalafil-mens-health",
-      "read_on": "2026-12-18",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/wellorithm"
     },
     {
@@ -2328,7 +2315,7 @@
       "excluded_states": [],
       "quote": "Free shipping",
       "source": "wellorithm.com/tadalafil-mens-health",
-      "read_on": "2026-12-18",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/wellorithm"
     },
     {
@@ -2342,7 +2329,7 @@
       "excluded_states": [],
       "quote": "Select a 4- or 12-week plan and complete payment. Consultation and shipping are included.",
       "source": "wellorithm.com/tadalafil-mens-health",
-      "read_on": "2026-12-18",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/wellorithm"
     },
     {
@@ -2356,7 +2343,7 @@
       "excluded_states": [],
       "quote": "FSA & HSA Eligible",
       "source": "wellorithm.com/tadalafil",
-      "read_on": "2026-11-30",
+      "read_on": "2026-12-18",
       "seller_page": "https://edmedprices.com/providers/wellorithm"
     },
     {
@@ -2370,7 +2357,7 @@
       "excluded_states": [],
       "quote": "Consultation & shipping included",
       "source": "bbhealthplus.com",
-      "read_on": "2026-12-15",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/bbhealthplus"
     },
     {
@@ -2384,7 +2371,7 @@
       "excluded_states": [],
       "quote": "What states do you service?",
       "source": "bbhealthplus.com",
-      "read_on": "2026-12-15",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/bbhealthplus"
     },
     {
@@ -2398,7 +2385,7 @@
       "excluded_states": [],
       "quote": "No monthly membership Cancel anytime",
       "source": "bbhealthplus.com",
-      "read_on": "2026-12-15",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/bbhealthplus"
     },
     {
@@ -2412,7 +2399,7 @@
       "excluded_states": [],
       "quote": "Your prescribed medications are shipped directly to your door.",
       "source": "bbhealthplus.com",
-      "read_on": "2026-12-15",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/bbhealthplus"
     },
     {
@@ -2426,7 +2413,7 @@
       "excluded_states": [],
       "quote": "A U.S.-licensed healthcare professional reviews your intake and builds a personalized treatment plan",
       "source": "bbhealthplus.com",
-      "read_on": "2026-12-15",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/bbhealthplus"
     },
     {
@@ -2440,7 +2427,7 @@
       "excluded_states": [],
       "quote": "Price includes consult, medication, supplies, shipping, and support",
       "source": "rxspanmd.com/category/sexual-health",
-      "read_on": "2026-12-15",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/rxspanmd"
     },
     {
@@ -2454,7 +2441,7 @@
       "excluded_states": [],
       "quote": "Cancel or change plans anytime",
       "source": "rxspanmd.com/category/sexual-health",
-      "read_on": "2026-12-15",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/rxspanmd"
     },
     {
@@ -2468,7 +2455,7 @@
       "excluded_states": [],
       "quote": "Price includes consult, medication, supplies, shipping, and support",
       "source": "rxspanmd.com/category/sexual-health",
-      "read_on": "2026-12-15",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/rxspanmd"
     },
     {
@@ -2482,7 +2469,7 @@
       "excluded_states": [],
       "quote": "After checkout, a provider will review your information to determine if treatment is right for you. Prescription is not guaranteed.",
       "source": "rxspanmd.com/category/sexual-health",
-      "read_on": "2026-12-15",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/rxspanmd"
     },
     {
@@ -2496,7 +2483,7 @@
       "excluded_states": [],
       "quote": "FREE Doctor Consultation – Quick phone consultation with licensed physicians",
       "source": "healthymale.com/erectile-dysfunction",
-      "read_on": "2026-12-02",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/healthymale"
     },
     {
@@ -2510,7 +2497,7 @@
       "excluded_states": [],
       "quote": "No automatic shipments, no surprise charges",
       "source": "healthymale.com/erectile-dysfunction",
-      "read_on": "2026-12-02",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/healthymale"
     },
     {
@@ -2524,7 +2511,7 @@
       "excluded_states": [],
       "quote": "FREE shipping on orders over $50 means more savings in your pocket.",
       "source": "healthymale.com/erectile-dysfunction",
-      "read_on": "2026-12-02",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/healthymale"
     },
     {
@@ -2538,7 +2525,7 @@
       "excluded_states": [],
       "quote": "FREE Prescription – No hidden consultation fees or prescription costs",
       "source": "healthymale.com/erectile-dysfunction",
-      "read_on": "2026-12-02",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/healthymale"
     },
     {
@@ -2552,7 +2539,7 @@
       "excluded_states": [],
       "quote": "Secure Medical's payment platform may accept certain HSA, FSA, or other eligible payment cards when supported by the payment processor and applicable transaction.",
       "source": "healthymale.com/faq",
-      "read_on": "2026-11-30",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/healthymale"
     },
     {
@@ -2566,7 +2553,7 @@
       "excluded_states": [],
       "quote": "What’s included ... Online evaluation with a licensed U.S. clinician",
       "source": "helimeds.com/treatments/sildenafil",
-      "read_on": "2026-12-15",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/helimeds"
     },
     {
@@ -2580,7 +2567,7 @@
       "excluded_states": [],
       "quote": "Pause or cancel anytime. No fees, no lock-ins. Save more with longer plans.",
       "source": "helimeds.com/treatments/sildenafil",
-      "read_on": "2026-12-15",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/helimeds"
     },
     {
@@ -2594,7 +2581,7 @@
       "excluded_states": [],
       "quote": "Free shipping",
       "source": "helimeds.com/treatments/sildenafil",
-      "read_on": "2026-12-15",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/helimeds"
     },
     {
@@ -2608,7 +2595,7 @@
       "excluded_states": [],
       "quote": "100% refund if not prescribed",
       "source": "helimeds.com/treatments/sildenafil",
-      "read_on": "2026-12-15",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/helimeds"
     },
     {
@@ -2706,7 +2693,7 @@
       "excluded_states": [],
       "quote": "100% online visit and checkout",
       "source": "tryshed.com/products/roxusnasalspray",
-      "read_on": "2026-12-09",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/shed"
     },
     {
@@ -2720,7 +2707,7 @@
       "excluded_states": [],
       "quote": "Cancel anytime",
       "source": "tryshed.com/products/roxusnasalspray",
-      "read_on": "2026-12-09",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/shed"
     },
     {
@@ -2734,7 +2721,7 @@
       "excluded_states": [],
       "quote": "Shipped straight to your door",
       "source": "tryshed.com/products/roxusnasalspray",
-      "read_on": "2026-12-09",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/shed"
     },
     {
@@ -2748,7 +2735,7 @@
       "excluded_states": [],
       "quote": "A U.S.-licensed provider reviews your information and, if approved, sends your prescription to the pharmacy.",
       "source": "tryshed.com/products/roxusnasalspray",
-      "read_on": "2026-12-09",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/shed"
     },
     {
@@ -2762,7 +2749,7 @@
       "excluded_states": [],
       "quote": "Payments may be made by credit or debit card (including FSA and HSA cards where accepted) within the Patient Portal.",
       "source": "tryshed.com/terms-and-conditions",
-      "read_on": "2026-11-30",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/shed"
     },
     {
@@ -2776,7 +2763,7 @@
       "excluded_states": [],
       "quote": "Shed does not accept insurance for its services.",
       "source": "tryshed.com/terms-and-conditions",
-      "read_on": "2026-11-30",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/shed"
     },
     {
@@ -2860,7 +2847,7 @@
       "excluded_states": [],
       "quote": "All prices are per month. Licensed provider care is included.",
       "source": "surnahealth.com/pricing",
-      "read_on": "2026-12-11",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/surna-health"
     },
     {
@@ -2874,7 +2861,7 @@
       "excluded_states": [],
       "quote": "Surna does not charge membership fees.",
       "source": "surnahealth.com/refund-policy",
-      "read_on": "2026-12-11",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/surna-health"
     },
     {
@@ -2888,7 +2875,7 @@
       "excluded_states": [],
       "quote": "We're available in most U.S. states. Your assessment will confirm availability where you live.",
       "source": "surnahealth.com/faq",
-      "read_on": "2026-12-11",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/surna-health"
     },
     {
@@ -2902,7 +2889,7 @@
       "excluded_states": [],
       "quote": "You can cancel online anytime in your account settings, or by emailing support@surnahealth.com. If you cancel before the next billing date shown in your account, you will not be charged again.",
       "source": "surnahealth.com/terms",
-      "read_on": "2026-12-11",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/surna-health"
     },
     {
@@ -2914,9 +2901,9 @@
       "usd": null,
       "all_50_states": null,
       "excluded_states": [],
-      "quote": "Charged at checkout, once per pharmacy shipment: from $10 standard, $20 two-day, $30 with a cold pack, $40 overnight.",
+      "quote": "From $10 standard, $20 two-day, $30 with a cold pack, $40 overnight.",
       "source": "surnahealth.com/pricing",
-      "read_on": "2026-12-11",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/surna-health"
     },
     {
@@ -2930,7 +2917,7 @@
       "excluded_states": [],
       "quote": "Every Surna prescription is written by a licensed provider licensed in the state where you live, after they review your health history. If it isn't right for you, they say so and you pay nothing.",
       "source": "surnahealth.com/treatments/sildenafil",
-      "read_on": "2026-12-11",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/surna-health"
     },
     {
@@ -2944,7 +2931,7 @@
       "excluded_states": [],
       "quote": "You can ask for a receipt to submit to your insurer, HSA, or FSA, but reimbursement isn't guaranteed.",
       "source": "surnahealth.com/faq",
-      "read_on": "2026-11-30",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/surna-health"
     },
     {
@@ -2958,7 +2945,7 @@
       "excluded_states": [],
       "quote": "Surna plans are self-pay; we don't bill insurance.",
       "source": "surnahealth.com/faq",
-      "read_on": "2026-11-30",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/surna-health"
     },
     {
@@ -2972,7 +2959,7 @@
       "excluded_states": [],
       "quote": "How much does a visit cost?\n\nIt’s FREE!",
       "source": "fridayplans.com/faq",
-      "read_on": "2026-12-13",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/friday-plans"
     },
     {
@@ -2986,7 +2973,7 @@
       "excluded_states": [],
       "quote": "Friday Plans is currently available in select US states but we are working to expand.",
       "source": "fridayplans.com/faq",
-      "read_on": "2026-12-13",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/friday-plans"
     },
     {
@@ -3000,7 +2987,7 @@
       "excluded_states": [],
       "quote": "Yes, you can cancel or snooze your subscription at any time, right from your profile.",
       "source": "fridayplans.com/faq",
-      "read_on": "2026-12-13",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/friday-plans"
     },
     {
@@ -3014,7 +3001,7 @@
       "excluded_states": [],
       "quote": "Is shipping free?\n\nShipping is always free!",
       "source": "fridayplans.com/faq",
-      "read_on": "2026-12-13",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/friday-plans"
     },
     {
@@ -3028,7 +3015,7 @@
       "excluded_states": [],
       "quote": "you complete our quick and easy questionnaire",
       "source": "fridayplans.com/faq",
-      "read_on": "2026-12-13",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/friday-plans"
     },
     {
@@ -3042,7 +3029,7 @@
       "excluded_states": [],
       "quote": "It costs you exactly $0.00. We waive the standard $39 fee.",
       "source": "scoreblue.com/faq",
-      "read_on": "2026-12-13",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/scoreblue"
     },
     {
@@ -3056,7 +3043,7 @@
       "excluded_states": [],
       "quote": "ScoreBlue is fully licensed to provide medical care and prescriptions in 48 states .",
       "source": "scoreblue.com/faq",
-      "read_on": "2026-12-13",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/scoreblue"
     },
     {
@@ -3070,7 +3057,7 @@
       "excluded_states": [],
       "quote": "You can cancel or pause any doctor approved pharmacy shipments at any time by calling our customer service department 1-800-675-9807.",
       "source": "scoreblue.com",
-      "read_on": "2026-12-13",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/scoreblue"
     },
     {
@@ -3084,7 +3071,7 @@
       "excluded_states": [],
       "quote": "Priority Delivery: We ship via USPS First Class Mail , which usually arrives at your door in 3 days .",
       "source": "scoreblue.com/faq",
-      "read_on": "2026-12-13",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/scoreblue"
     },
     {
@@ -3098,7 +3085,7 @@
       "excluded_states": [],
       "quote": "A US-licensed medical provider reviews your answers immediately. ScoreBlue pays for this visit - so you don't have to.",
       "source": "scoreblue.com/faq",
-      "read_on": "2026-12-13",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/scoreblue"
     },
     {
@@ -3112,7 +3099,7 @@
       "excluded_states": [],
       "quote": "Arsynl offers service in the United States only but based on the therapy and medication being prescribed, there may be restrictions based on state.",
       "source": "arsynl.com/faq",
-      "read_on": "2026-12-13",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/arsynl-rx"
     },
     {
@@ -3126,7 +3113,7 @@
       "excluded_states": [],
       "quote": "Login to your Arsynl account and reorder or cancel at any time.",
       "source": "arsynl.com/faq",
-      "read_on": "2026-12-13",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/arsynl-rx"
     },
     {
@@ -3140,7 +3127,7 @@
       "excluded_states": [],
       "quote": "No. Your medication will ship via Rush No-Contact delivery, a signature is not required.",
       "source": "arsynl.com/faq",
-      "read_on": "2026-12-13",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/arsynl-rx"
     },
     {
@@ -3154,7 +3141,7 @@
       "excluded_states": [],
       "quote": "A U.S.-licensed provider carefully reviews your information for safety and eligibility.",
       "source": "arsynl.com/faq",
-      "read_on": "2026-12-13",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/arsynl-rx"
     },
     {
@@ -3168,7 +3155,7 @@
       "excluded_states": [],
       "quote": "Each plan includes the provider review, discreet shipping and questions answered by a clinician; if a provider cannot prescribe for you, you are refunded in full.",
       "source": "galahealth.co/mens-health/ed-medication-cost",
-      "read_on": "2026-12-13",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/gala-health"
     },
     {
@@ -3182,7 +3169,7 @@
       "excluded_states": [],
       "quote": "Medical services provided by licensed US physicians across all 50 states.",
       "source": "galahealth.co/mens-health",
-      "read_on": "2026-12-13",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/gala-health"
     },
     {
@@ -3196,7 +3183,7 @@
       "excluded_states": [],
       "quote": "Cancel anytime, in your account or through customer service, at least 72 hours before your next billing date. Your plan runs to the end of the cycle you paid for.",
       "source": "galahealth.co/about",
-      "read_on": "2026-12-13",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/gala-health"
     },
     {
@@ -3210,7 +3197,7 @@
       "excluded_states": [],
       "quote": "Free, discreet shipping, refrigerated as needed, with order tracking in the Gala app.",
       "source": "galahealth.co/about",
-      "read_on": "2026-12-13",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/gala-health"
     },
     {
@@ -3224,7 +3211,7 @@
       "excluded_states": [],
       "quote": "A US-licensed provider reviews your answers and prescribes only if it's appropriate for you.",
       "source": "galahealth.co/lp/ed",
-      "read_on": "2026-12-13",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/gala-health"
     },
     {
@@ -3238,7 +3225,7 @@
       "excluded_states": [],
       "quote": "DiRx Inc. is a licensed US-based pharmacy with FDA-approved generic medicine. Licensed in ALL 50 states + DC .",
       "source": "dirxhealth.com/sildenafil-citrate",
-      "read_on": "2026-12-14",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/dirx"
     },
     {
@@ -3252,7 +3239,7 @@
       "excluded_states": [],
       "quote": "Estimated shipping fee (per order) i Ground $6.00 Processing fee (per prescription) i $5.00",
       "source": "dirxhealth.com/tadalafil",
-      "read_on": "2026-12-14",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/dirx"
     },
     {
@@ -3266,7 +3253,7 @@
       "excluded_states": [],
       "quote": "Prescription Details",
       "source": "dirxhealth.com/tadalafil",
-      "read_on": "2026-12-14",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/dirx"
     },
     {
@@ -3308,7 +3295,7 @@
       "excluded_states": [],
       "quote": "Not only do we offer transparent, low prices on FDA-approved treatments, we offer free erectile dysfunction and affordable premature ejaculation online doctor consultations.",
       "source": "redboxrx.com/treatments/sildenafil",
-      "read_on": "2026-12-16",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/redbox-rx"
     },
     {
@@ -3322,7 +3309,7 @@
       "excluded_states": [],
       "quote": "No membership fees.",
       "source": "redboxrx.com/treatments/sildenafil",
-      "read_on": "2026-12-16",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/redbox-rx"
     },
     {
@@ -3336,7 +3323,7 @@
       "excluded_states": [],
       "quote": "All prescribed ED or PE medications ship fast and free in discreet packaging from our U.S. licensed pharmacy.",
       "source": "redboxrx.com/treatments/sildenafil",
-      "read_on": "2026-12-16",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/redbox-rx"
     },
     {
@@ -3350,7 +3337,7 @@
       "excluded_states": [],
       "quote": "After a review by a U.S. licensed medical provider, you will receive recommended treatment options so you can complete your prescription order.",
       "source": "redboxrx.com/treatments/sildenafil",
-      "read_on": "2026-12-16",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/redbox-rx"
     },
     {
@@ -3364,7 +3351,7 @@
       "excluded_states": [],
       "quote": "Our clinicians will issue a free private prescription if you're eligible for treatment.",
       "source": "ziphealth.co/clinics/erectile-dysfunction/generic-tadalafil",
-      "read_on": "2026-12-16",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/ziphealth"
     },
     {
@@ -3378,7 +3365,7 @@
       "excluded_states": [],
       "quote": "You can cancel subscription online at anytime.",
       "source": "ziphealth.co/clinics/erectile-dysfunction/generic-tadalafil",
-      "read_on": "2026-12-16",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/ziphealth"
     },
     {
@@ -3392,7 +3379,7 @@
       "excluded_states": [],
       "quote": "We ship every order in plain, discreet packaging, without any branding or labels.",
       "source": "ziphealth.co/clinics/erectile-dysfunction/generic-tadalafil",
-      "read_on": "2026-12-16",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/ziphealth"
     },
     {
@@ -3406,7 +3393,7 @@
       "excluded_states": [],
       "quote": "You don't need health insurance or an existing prescription to use our service. Our clinicians will issue a free private prescription if you're eligible for treatment.",
       "source": "ziphealth.co/clinics/erectile-dysfunction/generic-tadalafil",
-      "read_on": "2026-12-16",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/ziphealth"
     },
     {
@@ -3434,7 +3421,7 @@
       "excluded_states": [],
       "quote": "$19 consult-no membership required",
       "source": "hidrb.com/care/mens-health/erectile-dysfunction",
-      "read_on": "2026-12-16",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/dr-b"
     },
     {
@@ -3448,7 +3435,7 @@
       "excluded_states": [],
       "quote": "Pick up and pay for the medication at the pharmacy of your choice. Or, get it delivered.",
       "source": "hidrb.com/care/mens-health/erectile-dysfunction",
-      "read_on": "2026-12-16",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/dr-b"
     },
     {
@@ -3476,7 +3463,7 @@
       "excluded_states": [],
       "quote": "Every price below includes your licensed provider’s review, your medication from a licensed U.S. pharmacy, and shipping. There is no membership fee and no insurance needed.",
       "source": "tides-health.com/pricing",
-      "read_on": "2026-12-16",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/tides-health"
     },
     {
@@ -3490,7 +3477,7 @@
       "excluded_states": [],
       "quote": "No membership fee.",
       "source": "tides-health.com/about-tides-facts",
-      "read_on": "2026-12-16",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/tides-health"
     },
     {
@@ -3504,7 +3491,7 @@
       "excluded_states": [],
       "quote": "Available in all 50 states.",
       "source": "tides-health.com/about-tides-facts",
-      "read_on": "2026-12-16",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/tides-health"
     },
     {
@@ -3518,7 +3505,7 @@
       "excluded_states": [],
       "quote": "Your plan renews automatically at the price shown for that plan until you cancel. To stop the next charge, cancel any time before your next renewal date (email admin@tides-health.com if you need help).",
       "source": "tides-health.com/pricing",
-      "read_on": "2026-12-16",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/tides-health"
     },
     {
@@ -3532,7 +3519,7 @@
       "excluded_states": [],
       "quote": "Shipped in discreet packaging.",
       "source": "tides-health.com/pricing",
-      "read_on": "2026-12-16",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/tides-health"
     },
     {
@@ -3546,7 +3533,7 @@
       "excluded_states": [],
       "quote": "Every price below includes your licensed provider’s review, your medication from a licensed U.S. pharmacy, and shipping.",
       "source": "tides-health.com/pricing",
-      "read_on": "2026-12-16",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/tides-health"
     },
     {
@@ -3560,7 +3547,7 @@
       "excluded_states": [],
       "quote": "HSA and FSA cards are accepted at checkout. Whether a purchase is eligible depends on your plan, so check with your plan administrator if you’re not sure.",
       "source": "tides-health.com/pricing",
-      "read_on": "2026-11-30",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/tides-health"
     },
     {
@@ -3574,7 +3561,7 @@
       "excluded_states": [],
       "quote": "No insurance is needed. Tides prices are self-pay, and the price you see is the price you pay.",
       "source": "tides-health.com/pricing",
-      "read_on": "2026-11-30",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/tides-health"
     },
     {
@@ -3588,7 +3575,7 @@
       "excluded_states": [],
       "quote": "Reboost is self-pay. Prices include the doctor visit and medication, if prescribed.",
       "source": "reboost.com",
-      "read_on": "2026-12-16",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/reboost"
     },
     {
@@ -3600,9 +3587,9 @@
       "usd": null,
       "all_50_states": null,
       "excluded_states": [],
-      "quote": "Delivery and service fees are $0 today and show as Free in your order summary.",
-      "source": "help.reboost.com/hc/en-us/articles/6612230745759-What-is-the-prescription-fee",
-      "read_on": "2026-12-16",
+      "quote": "On a monthly plan, each refill is charged on its own.",
+      "source": "help.reboost.com/hc/en-us/articles/6567338620447-Am-I-charged-separately-for-each-refill",
+      "read_on": "2026-12-19",
       "seller_page": "https://edmedprices.com/providers/reboost"
     },
     {
@@ -3618,7 +3605,7 @@
       ],
       "quote": "Reboost doesn't offer ED treatment in North Dakota.",
       "source": "help.reboost.com/hc/en-us/articles/6567376723487-Do-I-need-a-video-visit-for-ED-in-my-state",
-      "read_on": "2026-12-16",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/reboost"
     },
     {
@@ -3632,7 +3619,7 @@
       "excluded_states": [],
       "quote": "Cancel any time in My Account: My Subscriptions, your plan, Manage my subscription, then Cancel subscription. No call needed.",
       "source": "help.reboost.com/hc/en-us/articles/6567387552799-How-do-I-cancel-my-subscription",
-      "read_on": "2026-12-16",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/reboost"
     },
     {
@@ -3646,7 +3633,7 @@
       "excluded_states": [],
       "quote": "Delivery is free today: your order summary shows the delivery fee as Free.",
       "source": "help.reboost.com/hc/en-us/articles/6612230750239-Is-shipping-free",
-      "read_on": "2026-12-16",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/reboost"
     },
     {
@@ -3658,9 +3645,9 @@
       "usd": null,
       "all_50_states": null,
       "excluded_states": [],
-      "quote": "Prescribed online by a US-licensed doctor. Delivered in plain packaging.",
-      "source": "reboost.com",
-      "read_on": "2026-12-16",
+      "quote": "A one-time order includes a prescription fee: $35 for most treatments and $50 for testosterone. Subscriptions don't have one.",
+      "source": "help.reboost.com/hc/en-us/articles/6612230745759-What-is-the-prescription-fee",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/reboost"
     },
     {
@@ -3674,7 +3661,7 @@
       "excluded_states": [],
       "quote": "You may be able to use an HSA or FSA, depending on your plan's rules. Your receipt is in My Account.",
       "source": "help.reboost.com/hc/en-us/articles/6567337397279-Can-I-use-my-HSA-or-FSA-card",
-      "read_on": "2026-11-30",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/reboost"
     },
     {
@@ -3688,7 +3675,7 @@
       "excluded_states": [],
       "quote": "Reboost is self-pay. We don't bill health insurance, Medicare or Medicaid.",
       "source": "help.reboost.com/hc/en-us/articles/6567337397279-Can-I-use-my-HSA-or-FSA-card",
-      "read_on": "2026-11-30",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/reboost"
     },
     {
@@ -3702,7 +3689,7 @@
       "excluded_states": [],
       "quote": "20 pills a month or buy once",
       "source": "reboost.com",
-      "read_on": "2026-11-30",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/reboost"
     },
     {
@@ -3716,7 +3703,7 @@
       "excluded_states": [],
       "quote": "Price Locked. Zero Hidden Fees. Incl.: MD Review, Rx & Meds",
       "source": "ttime.men/overtime",
-      "read_on": "2026-12-16",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/t-time"
     },
     {
@@ -3730,7 +3717,7 @@
       "excluded_states": [],
       "quote": "12 troches · 30-day supply. $99 billed today and every 27 days to help avoid shipment delays.",
       "source": "ttime.men/overtime",
-      "read_on": "2026-12-16",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/t-time"
     },
     {
@@ -3744,7 +3731,7 @@
       "excluded_states": [],
       "quote": "We currently provide services in all 50 states and the District of Columbia. We are unable to accept patients located in U.S. territories, on U.S. military bases or in U.S. embassies abroad.",
       "source": "ttime.men/terms-conditions",
-      "read_on": "2026-12-16",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/t-time"
     },
     {
@@ -3758,7 +3745,7 @@
       "excluded_states": [],
       "quote": "You can stop future renewals through your patient portal before the next scheduled charge.",
       "source": "ttime.men/return-policy",
-      "read_on": "2026-12-16",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/t-time"
     },
     {
@@ -3772,7 +3759,7 @@
       "excluded_states": [],
       "quote": "Yes. Everything happens online, and your order ships in plain, discreet packaging.",
       "source": "ttime.men/overtime",
-      "read_on": "2026-12-16",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/t-time"
     },
     {
@@ -3786,7 +3773,7 @@
       "excluded_states": [],
       "quote": "A licensed M.D. reviews your intake. If approved, you get a prescription.",
       "source": "ttime.men/overtime",
-      "read_on": "2026-12-16",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/t-time"
     },
     {
@@ -3800,7 +3787,7 @@
       "excluded_states": [],
       "quote": "Compounded ED troches are typically out of pocket. Coverage varies, so you'd need to check your specific plan.",
       "source": "ttime.men/overtime",
-      "read_on": "2026-11-30",
+      "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/t-time"
     },
     {
@@ -3898,7 +3885,7 @@
       "excluded_states": [],
       "quote": "No insurance billing. Itemized receipts for FSA or HSA claims are in your patient portal; your plan decides what qualifies.",
       "source": "affinitydirect.com/verify",
-      "read_on": "2026-11-30",
+      "read_on": "2026-12-17",
       "seller_page": "https://edmedprices.com/providers/affinity-direct"
     },
     {
@@ -3912,7 +3899,7 @@
       "excluded_states": [],
       "quote": "Affinity Direct does not bill insurance.",
       "source": "affinitydirect.com/verify",
-      "read_on": "2026-11-30",
+      "read_on": "2026-12-17",
       "seller_page": "https://edmedprices.com/providers/affinity-direct"
     },
     {
@@ -3926,7 +3913,7 @@
       "excluded_states": [],
       "quote": "No. Every supply can be bought once: it is charged at checkout and never renews. Auto-refill is optional, 15% off every supply, and you can cancel it anytime in the patient portal.",
       "source": "affinitydirect.com/ed/pricing",
-      "read_on": "2026-11-30",
+      "read_on": "2026-12-17",
       "seller_page": "https://edmedprices.com/providers/affinity-direct"
     },
     {
@@ -3940,7 +3927,7 @@
       "excluded_states": [],
       "quote": "There is no membership fee, no separate provider fee, and no insurance needed, and the price covers licensed provider review, medication when prescribed, and discreet shipping.",
       "source": "surfbound.co/menshealth",
-      "read_on": "2026-12-17",
+      "read_on": "2026-12-23",
       "seller_page": "https://edmedprices.com/providers/surfbound-health"
     },
     {
@@ -3954,7 +3941,7 @@
       "excluded_states": [],
       "quote": "There is no membership fee, no consultation fee, no dose-based price increase, no contract and no cancellation fee.",
       "source": "surfbound.co/surfbound-fees-and-cancellation",
-      "read_on": "2026-12-17",
+      "read_on": "2026-12-23",
       "seller_page": "https://edmedprices.com/providers/surfbound-health"
     },
     {
@@ -3966,9 +3953,9 @@
       "usd": null,
       "all_50_states": true,
       "excluded_states": [],
-      "quote": "Start from any state. A licensed provider reviews your intake. A prescription is not guaranteed.",
+      "quote": "Start from any state, including Washington, D.C. A licensed provider reviews your intake. A prescription is not guaranteed.",
       "source": "surfbound.co/locations",
-      "read_on": "2026-12-17",
+      "read_on": "2026-12-23",
       "seller_page": "https://edmedprices.com/providers/surfbound-health"
     },
     {
@@ -3982,7 +3969,7 @@
       "excluded_states": [],
       "quote": "Cancel future renewals anytime in your patient portal. No advance notice is required, there is no cancellation fee, and there is no long-term commitment.",
       "source": "surfbound.co/surfbound-fees-and-cancellation",
-      "read_on": "2026-12-17",
+      "read_on": "2026-12-23",
       "seller_page": "https://edmedprices.com/providers/surfbound-health"
     },
     {
@@ -3996,7 +3983,7 @@
       "excluded_states": [],
       "quote": "After your treatment is approved and the pharmacy processes the order, it typically ships within about 1-2 business days, with delivery usually 2-5 business days later.",
       "source": "surfbound.co/menshealth",
-      "read_on": "2026-12-17",
+      "read_on": "2026-12-23",
       "seller_page": "https://edmedprices.com/providers/surfbound-health"
     },
     {
@@ -4010,7 +3997,7 @@
       "excluded_states": [],
       "quote": "Every plan includes a private online intake, a licensed provider review, and discreet shipping if prescribed.",
       "source": "surfbound.co/sildenafil",
-      "read_on": "2026-12-17",
+      "read_on": "2026-12-23",
       "seller_page": "https://edmedprices.com/providers/surfbound-health"
     },
     {
@@ -4024,7 +4011,7 @@
       "excluded_states": [],
       "quote": "Start through Surfbound's secure checkout. If your HSA or FSA card does not work there, you can use a personal card and ask your plan administrator about reimbursement.",
       "source": "surfbound.co/learn/glp1-hsa-fsa-guide",
-      "read_on": "2026-11-30",
+      "read_on": "2026-12-23",
       "seller_page": "https://edmedprices.com/providers/surfbound-health"
     },
     {
@@ -4038,7 +4025,7 @@
       "excluded_states": [],
       "quote": "Cash-pay only. You can use Surfbound whether or not you have insurance. Surfbound does not bill insurance. No prior authorization required.",
       "source": "surfbound.co/pricing",
-      "read_on": "2026-11-30",
+      "read_on": "2026-12-23",
       "seller_page": "https://edmedprices.com/providers/surfbound-health"
     },
     {
@@ -4136,7 +4123,7 @@
       "excluded_states": [],
       "quote": "HSA and FSA cards are usually accepted, depending on your plan, since the medication is physician-prescribed.",
       "source": "hellopepti.com/faq",
-      "read_on": "2026-11-30",
+      "read_on": "2026-12-18",
       "seller_page": "https://edmedprices.com/providers/pepti"
     },
     {
@@ -4150,7 +4137,7 @@
       "excluded_states": [],
       "quote": "Pepti is cash-pay and does not bill insurance.",
       "source": "hellopepti.com/faq",
-      "read_on": "2026-11-30",
+      "read_on": "2026-12-18",
       "seller_page": "https://edmedprices.com/providers/pepti"
     },
     {
@@ -4234,7 +4221,7 @@
       "excluded_states": [],
       "quote": "Do you accept FSA/HSA ? Yes!",
       "source": "nuimage.com/faq",
-      "read_on": "2026-11-30",
+      "read_on": "2026-12-18",
       "seller_page": "https://edmedprices.com/providers/nu-image-medical"
     },
     {
@@ -4248,7 +4235,7 @@
       "excluded_states": [],
       "quote": "At this time, Nu Image® does not accept insurance, and Nu Image® services are not covered by insurance.",
       "source": "nuimage.com/faq",
-      "read_on": "2026-11-30",
+      "read_on": "2026-12-18",
       "seller_page": "https://edmedprices.com/providers/nu-image-medical"
     },
     {
@@ -4274,7 +4261,7 @@
       "usd": null,
       "all_50_states": null,
       "excluded_states": [],
-      "quote": "Memberships: cancel any time to stop future renewals. Payments already made are not refunded. How to cancel: email us at support@vitalsvault.com or contact us from your account dashboard.",
+      "quote": "Memberships: cancel any time to stop future renewals. Payments already made are not refunded.",
       "source": "vitalsvault.com/refund-policy",
       "read_on": "2026-12-19",
       "seller_page": "https://edmedprices.com/providers/vitals-vault"
@@ -4302,10 +4289,533 @@
       "usd": null,
       "all_50_states": null,
       "excluded_states": [],
-      "quote": "Reviewed by a US-licensed clinician, and prescribed only if it suits you. Filled by a licensed US pharmacy. Compounded medications are not FDA-approved.",
+      "quote": "Reviewed by a US-licensed clinician, and prescribed only if it suits you ... Filled by a licensed US pharmacy",
       "source": "vitalsvault.com/treatments/mens-sildenafil",
       "read_on": "2026-12-19",
       "seller_page": "https://edmedprices.com/providers/vitals-vault"
+    },
+    {
+      "seller": "Leland Health",
+      "seller_slug": "leland-health",
+      "seller_kind": "compounder",
+      "topic": "visit fee",
+      "verdict": null,
+      "usd": 0,
+      "all_50_states": null,
+      "excluded_states": [],
+      "quote": "Free 5-min intake · Full refund if not approved",
+      "source": "lelandhealth.com/erectile-dysfunction",
+      "read_on": "2026-12-20",
+      "seller_page": "https://edmedprices.com/providers/leland-health"
+    },
+    {
+      "seller": "Leland Health",
+      "seller_slug": "leland-health",
+      "seller_kind": "compounder",
+      "topic": "cancellation",
+      "verdict": null,
+      "usd": null,
+      "all_50_states": null,
+      "excluded_states": [],
+      "quote": "You may cancel anytime by emailing help@lelandhealth.com or, where available, from your online account. To stop the next charge, your request must reach us at least 72 hours before your next billing date",
+      "source": "lelandhealth.com/legal",
+      "read_on": "2026-12-20",
+      "seller_page": "https://edmedprices.com/providers/leland-health"
+    },
+    {
+      "seller": "Leland Health",
+      "seller_slug": "leland-health",
+      "seller_kind": "compounder",
+      "topic": "shipping",
+      "verdict": null,
+      "usd": null,
+      "all_50_states": null,
+      "excluded_states": [],
+      "quote": "Discreet free shipping",
+      "source": "lelandhealth.com/erectile-dysfunction",
+      "read_on": "2026-12-20",
+      "seller_page": "https://edmedprices.com/providers/leland-health"
+    },
+    {
+      "seller": "Leland Health",
+      "seller_slug": "leland-health",
+      "seller_kind": "compounder",
+      "topic": "prescription",
+      "verdict": null,
+      "usd": null,
+      "all_50_states": null,
+      "excluded_states": [],
+      "quote": "A licensed provider in your state reviews it, usually within 24 hours.",
+      "source": "lelandhealth.com/erectile-dysfunction",
+      "read_on": "2026-12-20",
+      "seller_page": "https://edmedprices.com/providers/leland-health"
+    },
+    {
+      "seller": "PrescribedRX",
+      "seller_slug": "prescribedrx",
+      "seller_kind": "compounder",
+      "topic": "visit fee",
+      "verdict": null,
+      "usd": 0,
+      "all_50_states": null,
+      "excluded_states": [],
+      "quote": "No insurance · Provider review included · Free priority shipping",
+      "source": "prescribedrx.com/sexual-health",
+      "read_on": "2026-12-20",
+      "seller_page": "https://edmedprices.com/providers/prescribedrx"
+    },
+    {
+      "seller": "PrescribedRX",
+      "seller_slug": "prescribedrx",
+      "seller_kind": "compounder",
+      "topic": "cancellation",
+      "verdict": null,
+      "usd": null,
+      "all_50_states": null,
+      "excluded_states": [],
+      "quote": "You must cancel your subscription before the next renewal date. Once a subscription renews, charges for that billing period are non refundable.",
+      "source": "prescribedrx.com/purchase-terms",
+      "read_on": "2026-12-20",
+      "seller_page": "https://edmedprices.com/providers/prescribedrx"
+    },
+    {
+      "seller": "PrescribedRX",
+      "seller_slug": "prescribedrx",
+      "seller_kind": "compounder",
+      "topic": "shipping",
+      "verdict": null,
+      "usd": null,
+      "all_50_states": null,
+      "excluded_states": [],
+      "quote": "Free priority shipping in plain packaging",
+      "source": "prescribedrx.com/sexual-health",
+      "read_on": "2026-12-20",
+      "seller_page": "https://edmedprices.com/providers/prescribedrx"
+    },
+    {
+      "seller": "PrescribedRX",
+      "seller_slug": "prescribedrx",
+      "seller_kind": "compounder",
+      "topic": "prescription",
+      "verdict": null,
+      "usd": null,
+      "all_50_states": null,
+      "excluded_states": [],
+      "quote": "A licensed provider reviews your answers. If treatment is not appropriate, you are refunded in full.",
+      "source": "prescribedrx.com/plans/prime-time",
+      "read_on": "2026-12-20",
+      "seller_page": "https://edmedprices.com/providers/prescribedrx"
+    },
+    {
+      "seller": "ionMD",
+      "seller_slug": "ionmd",
+      "seller_kind": "compounder",
+      "topic": "prescription",
+      "verdict": null,
+      "usd": null,
+      "all_50_states": null,
+      "excluded_states": [],
+      "quote": "A licensed clinician in your state decides whether Sildenafil is right for you.",
+      "source": "ionmd.com/treatments/sildenafil",
+      "read_on": "2026-12-20",
+      "seller_page": "https://edmedprices.com/providers/ionmd"
+    },
+    {
+      "seller": "VevaMD",
+      "seller_slug": "vevamd",
+      "seller_kind": "telehealth",
+      "topic": "visit fee",
+      "verdict": null,
+      "usd": 0,
+      "all_50_states": null,
+      "excluded_states": [],
+      "quote": "One price covers your physician review, your medication and discreet shipping.",
+      "source": "vevamd.com/ed",
+      "read_on": "2026-12-21",
+      "seller_page": "https://edmedprices.com/providers/vevamd"
+    },
+    {
+      "seller": "VevaMD",
+      "seller_slug": "vevamd",
+      "seller_kind": "telehealth",
+      "topic": "states served",
+      "verdict": null,
+      "usd": null,
+      "all_50_states": false,
+      "excluded_states": [
+        "ND"
+      ],
+      "quote": "Available in every state except North Dakota.",
+      "source": "vevamd.com/ed/sildenafil",
+      "read_on": "2026-12-21",
+      "seller_page": "https://edmedprices.com/providers/vevamd"
+    },
+    {
+      "seller": "VevaMD",
+      "seller_slug": "vevamd",
+      "seller_kind": "telehealth",
+      "topic": "cancellation",
+      "verdict": null,
+      "usd": null,
+      "all_50_states": null,
+      "excluded_states": [],
+      "quote": "No membership fee. Cancel anytime. Full refund if not prescribed. HSA & FSA eligible.",
+      "source": "vevamd.com/ed/sildenafil",
+      "read_on": "2026-12-21",
+      "seller_page": "https://edmedprices.com/providers/vevamd"
+    },
+    {
+      "seller": "VevaMD",
+      "seller_slug": "vevamd",
+      "seller_kind": "telehealth",
+      "topic": "shipping",
+      "verdict": null,
+      "usd": null,
+      "all_50_states": null,
+      "excluded_states": [],
+      "quote": "One price covers your physician review, your medication and discreet shipping.",
+      "source": "vevamd.com/ed",
+      "read_on": "2026-12-21",
+      "seller_page": "https://edmedprices.com/providers/vevamd"
+    },
+    {
+      "seller": "VevaMD",
+      "seller_slug": "vevamd",
+      "seller_kind": "telehealth",
+      "topic": "prescription",
+      "verdict": null,
+      "usd": null,
+      "all_50_states": null,
+      "excluded_states": [],
+      "quote": "VevaMD's medical partner is Beluga Health, P.A., a physician group licensed in all 50 states and DC.",
+      "source": "vevamd.com/ed",
+      "read_on": "2026-12-21",
+      "seller_page": "https://edmedprices.com/providers/vevamd"
+    },
+    {
+      "seller": "Big Ed's Meds",
+      "seller_slug": "bigedsmeds",
+      "seller_kind": "telehealth",
+      "topic": "visit fee",
+      "verdict": null,
+      "usd": 0,
+      "all_50_states": null,
+      "excluded_states": [],
+      "quote": "In most cases, you may be eligible for a consultation at no-cost included with your order.",
+      "source": "bigedsmeds.com/faq",
+      "read_on": "2026-12-21",
+      "seller_page": "https://edmedprices.com/providers/bigedsmeds"
+    },
+    {
+      "seller": "Big Ed's Meds",
+      "seller_slug": "bigedsmeds",
+      "seller_kind": "telehealth",
+      "topic": "states served",
+      "verdict": null,
+      "usd": null,
+      "all_50_states": false,
+      "excluded_states": [
+        "AK",
+        "SC"
+      ],
+      "quote": "Big Eds Meds offers service in all states except Alaska and all therapies in South Carolina except erectile dysfunction.",
+      "source": "bigedsmeds.com/faq",
+      "read_on": "2026-12-21",
+      "seller_page": "https://edmedprices.com/providers/bigedsmeds"
+    },
+    {
+      "seller": "Big Ed's Meds",
+      "seller_slug": "bigedsmeds",
+      "seller_kind": "telehealth",
+      "topic": "cancellation",
+      "verdict": null,
+      "usd": null,
+      "all_50_states": null,
+      "excluded_states": [],
+      "quote": "You can login to your Big Eds Meds account and reorder or cancel at any time.",
+      "source": "bigedsmeds.com/faq",
+      "read_on": "2026-12-21",
+      "seller_page": "https://edmedprices.com/providers/bigedsmeds"
+    },
+    {
+      "seller": "Big Ed's Meds",
+      "seller_slug": "bigedsmeds",
+      "seller_kind": "telehealth",
+      "topic": "shipping",
+      "verdict": null,
+      "usd": null,
+      "all_50_states": null,
+      "excluded_states": [],
+      "quote": "Free rush delivery",
+      "source": "bigedsmeds.com/erectile-dysfunction",
+      "read_on": "2026-12-21",
+      "seller_page": "https://edmedprices.com/providers/bigedsmeds"
+    },
+    {
+      "seller": "Big Ed's Meds",
+      "seller_slug": "bigedsmeds",
+      "seller_kind": "telehealth",
+      "topic": "prescription",
+      "verdict": null,
+      "usd": null,
+      "all_50_states": null,
+      "excluded_states": [],
+      "quote": "Each doctor you interact with is licensed to prescribe medicine and treat patients in the state you live in.",
+      "source": "bigedsmeds.com/faq",
+      "read_on": "2026-12-21",
+      "seller_page": "https://edmedprices.com/providers/bigedsmeds"
+    },
+    {
+      "seller": "Marley Drug",
+      "seller_slug": "marley-drug",
+      "seller_kind": "pharmacy",
+      "topic": "states served",
+      "verdict": null,
+      "usd": null,
+      "all_50_states": true,
+      "excluded_states": [],
+      "quote": "We ship to all 50 states. Our average delivery time is 2 days.",
+      "source": "marleydrug.com/sildenafil-and-tadalafil",
+      "read_on": "2026-12-21",
+      "seller_page": "https://edmedprices.com/providers/marley-drug"
+    },
+    {
+      "seller": "Marley Drug",
+      "seller_slug": "marley-drug",
+      "seller_kind": "pharmacy",
+      "topic": "shipping",
+      "verdict": null,
+      "usd": null,
+      "all_50_states": null,
+      "excluded_states": [],
+      "quote": "For orders of 10 or more tablets of sildenafil or tadalafil, we ship your medication discretely to your door for FREE.",
+      "source": "marleydrug.com/sildenafil-and-tadalafil",
+      "read_on": "2026-12-21",
+      "seller_page": "https://edmedprices.com/providers/marley-drug"
+    },
+    {
+      "seller": "Marley Drug",
+      "seller_slug": "marley-drug",
+      "seller_kind": "pharmacy",
+      "topic": "prescription",
+      "verdict": null,
+      "usd": null,
+      "all_50_states": null,
+      "excluded_states": [],
+      "quote": "Tell your healthcare provider to phone (800) 810-7790, fax (336) 771-9921, or E-Scribe the prescription to Marley Drug.",
+      "source": "marleydrug.com/sildenafil-and-tadalafil",
+      "read_on": "2026-12-21",
+      "seller_page": "https://edmedprices.com/providers/marley-drug"
+    },
+    {
+      "seller": "KwikMed",
+      "seller_slug": "kwikmed",
+      "seller_kind": "telehealth",
+      "topic": "visit fee",
+      "verdict": null,
+      "usd": 0,
+      "all_50_states": null,
+      "excluded_states": [],
+      "quote": "Online Consultation - there is no fee for this consultation",
+      "source": "kwikmed.com/buy-sildenafil",
+      "read_on": "2026-12-21",
+      "seller_page": "https://edmedprices.com/providers/kwikmed"
+    },
+    {
+      "seller": "KwikMed",
+      "seller_slug": "kwikmed",
+      "seller_kind": "telehealth",
+      "topic": "shipping",
+      "verdict": null,
+      "usd": null,
+      "all_50_states": null,
+      "excluded_states": [],
+      "quote": "Orders which complete the physician consultation by 1:00pm Mountain, Monday - Friday will be shipped that same day.",
+      "source": "kwikmed.com/buy-sildenafil",
+      "read_on": "2026-12-21",
+      "seller_page": "https://edmedprices.com/providers/kwikmed"
+    },
+    {
+      "seller": "KwikMed",
+      "seller_slug": "kwikmed",
+      "seller_kind": "telehealth",
+      "topic": "prescription",
+      "verdict": null,
+      "usd": null,
+      "all_50_states": null,
+      "excluded_states": [],
+      "quote": "A U.S. licensed Physician will review your online consultation and either approve or decline your prescription for Sildenafil.",
+      "source": "kwikmed.com/buy-sildenafil",
+      "read_on": "2026-12-21",
+      "seller_page": "https://edmedprices.com/providers/kwikmed"
+    },
+    {
+      "seller": "DrHouse",
+      "seller_slug": "drhouse",
+      "seller_kind": "telehealth",
+      "topic": "visit fee",
+      "verdict": null,
+      "usd": 129,
+      "all_50_states": null,
+      "excluded_states": [],
+      "quote": "DrHouse urgent care, primary care, and specialist visits are $129 or your copay.",
+      "source": "drhouse.com/erectile-dysfunction",
+      "read_on": "2026-12-21",
+      "seller_page": "https://edmedprices.com/providers/drhouse"
+    },
+    {
+      "seller": "DrHouse",
+      "seller_slug": "drhouse",
+      "seller_kind": "telehealth",
+      "topic": "states served",
+      "verdict": null,
+      "usd": null,
+      "all_50_states": true,
+      "excluded_states": [],
+      "quote": "DrHouse offers its full range of telehealth services in all 50 states across the United States.",
+      "source": "drhouse.com/contact",
+      "read_on": "2026-12-21",
+      "seller_page": "https://edmedprices.com/providers/drhouse"
+    },
+    {
+      "seller": "DrHouse",
+      "seller_slug": "drhouse",
+      "seller_kind": "telehealth",
+      "topic": "cancellation",
+      "verdict": null,
+      "usd": null,
+      "all_50_states": null,
+      "excluded_states": [],
+      "quote": "You may cancel any active appointments for Services at any time.",
+      "source": "drhouse.com/terms-of-use",
+      "read_on": "2026-12-21",
+      "seller_page": "https://edmedprices.com/providers/drhouse"
+    },
+    {
+      "seller": "DrHouse",
+      "seller_slug": "drhouse",
+      "seller_kind": "telehealth",
+      "topic": "prescription",
+      "verdict": null,
+      "usd": null,
+      "all_50_states": null,
+      "excluded_states": [],
+      "quote": "Choose your doctor, start a virtual visit, and have your prescriptions sent to your preferred pharmacy for pickup",
+      "source": "drhouse.com/erectile-dysfunction",
+      "read_on": "2026-12-21",
+      "seller_page": "https://edmedprices.com/providers/drhouse"
+    },
+    {
+      "seller": "DrHouse",
+      "seller_slug": "drhouse",
+      "seller_kind": "telehealth",
+      "topic": "HSA/FSA",
+      "verdict": "accepts",
+      "usd": null,
+      "all_50_states": null,
+      "excluded_states": [],
+      "quote": "If you have an FSA or HSA debit card, it can be used to pay for one-time DrHouse visits.",
+      "source": "drhouse.com/pricing",
+      "read_on": "2026-12-21",
+      "seller_page": "https://edmedprices.com/providers/drhouse"
+    },
+    {
+      "seller": "DrHouse",
+      "seller_slug": "drhouse",
+      "seller_kind": "telehealth",
+      "topic": "insurance",
+      "verdict": "accepted",
+      "usd": null,
+      "all_50_states": null,
+      "excluded_states": [],
+      "quote": "We accept most major insurance plans, making healthcare easy and affordable.",
+      "source": "drhouse.com/erectile-dysfunction",
+      "read_on": "2026-12-21",
+      "seller_page": "https://edmedprices.com/providers/drhouse"
+    },
+    {
+      "seller": "EverSlim",
+      "seller_slug": "everslim",
+      "seller_kind": "compounder",
+      "topic": "visit fee",
+      "verdict": null,
+      "usd": null,
+      "all_50_states": null,
+      "excluded_states": [],
+      "quote": "You are only charged if a provider prescribes.",
+      "source": "everslim.co/ed",
+      "read_on": "2026-12-23",
+      "seller_page": "https://edmedprices.com/providers/everslim"
+    },
+    {
+      "seller": "EverSlim",
+      "seller_slug": "everslim",
+      "seller_kind": "compounder",
+      "topic": "states served",
+      "verdict": null,
+      "usd": null,
+      "all_50_states": true,
+      "excluded_states": [],
+      "quote": "Our telehealth services are available to patients located in all 50 U.S. states and the District of Columbia.",
+      "source": "everslim.co",
+      "read_on": "2026-12-23",
+      "seller_page": "https://edmedprices.com/providers/everslim"
+    },
+    {
+      "seller": "EverSlim",
+      "seller_slug": "everslim",
+      "seller_kind": "compounder",
+      "topic": "cancellation",
+      "verdict": null,
+      "usd": null,
+      "all_50_states": null,
+      "excluded_states": [],
+      "quote": "To cancel, please contact EverSlim support at blake@everslim.co or (516) 386-0143 ... cancellation requests must be received at least 72 hours before your next billing date.",
+      "source": "everslim.co/cancellation",
+      "read_on": "2026-12-23",
+      "seller_page": "https://edmedprices.com/providers/everslim"
+    },
+    {
+      "seller": "EverSlim",
+      "seller_slug": "everslim",
+      "seller_kind": "compounder",
+      "topic": "prescription",
+      "verdict": null,
+      "usd": null,
+      "all_50_states": null,
+      "excluded_states": [],
+      "quote": "A licensed US provider reviews it and decides whether treatment is right for you and at what dose.",
+      "source": "everslim.co/ed",
+      "read_on": "2026-12-23",
+      "seller_page": "https://edmedprices.com/providers/everslim"
+    },
+    {
+      "seller": "EverSlim",
+      "seller_slug": "everslim",
+      "seller_kind": "compounder",
+      "topic": "HSA/FSA",
+      "verdict": "eligible",
+      "usd": null,
+      "all_50_states": null,
+      "excluded_states": [],
+      "quote": "Some members may be eligible to pay for portions of the Services using a health savings account (HSA), flexible spending account (FSA)",
+      "source": "everslim.co/terms",
+      "read_on": "2026-12-23",
+      "seller_page": "https://edmedprices.com/providers/everslim"
+    },
+    {
+      "seller": "EverSlim",
+      "seller_slug": "everslim",
+      "seller_kind": "compounder",
+      "topic": "insurance",
+      "verdict": "not-accepted",
+      "usd": null,
+      "all_50_states": null,
+      "excluded_states": [],
+      "quote": "The Services operate on a cash-pay basis; EverSlim, the Provider Group, and the Pharmacy do not submit claims to commercial insurance, Medicare, Medicaid, TRICARE",
+      "source": "everslim.co/terms",
+      "read_on": "2026-12-23",
+      "seller_page": "https://edmedprices.com/providers/everslim"
     }
   ]
 }
