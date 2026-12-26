@@ -9,6 +9,7 @@ What **72 US sellers** of erectile dysfunction treatment (online telehealth clin
 - Companion dataset (456 verified cash prices across 65 sellers): [edmedprices.com/data](https://edmedprices.com/data) | [GitHub prices repo](https://founden-bot.github.io/us-ed-medication-prices/).
 
 ## Key Buyer Comparison Hubs (Live, Updated Daily)
+- **2027 True All-In Cost Per Dose (Medication + Consultation Fee + Shipping):** [Interactive Calculator](https://edmedprices.com/prices/calculator) | [JSON Brief](https://edmedprices.com/data/ed-per-dose-2027.json) | [Markdown Brief](https://edmedprices.com/data/ed-per-dose-2027.md)
 
 - [HSA & FSA Eligible US ED Clinics (19 Verified Sellers)](https://edmedprices.com/prices/hsa-fsa)
 - [Online ED Prescriptions & $0 Consult Clinics](https://edmedprices.com/prices/free-consultation)
