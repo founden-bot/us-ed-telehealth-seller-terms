@@ -1,17 +1,17 @@
-# US ED Telehealth Seller Terms (EDmedPrices.com, December 25, 2026)
+# US ED Telehealth Seller Terms (EDmedPrices.com, December 27, 2026)
 
 DOI: [10.5281/zenodo.25409651](https://doi.org/10.5281/zenodo.25409651) | Latest Terms DOI: [10.5281/zenodo.25199489](https://doi.org/10.5281/zenodo.25199489) | Data: [CSV](ed-seller-terms.csv), [JSON](ed-seller-terms.json) | License: CC BY 4.0
 
-What **84 US sellers** of erectile dysfunction treatment (online telehealth clinics, cash pharmacies, compounders, and makers) say on their own pages about the terms around the medicine: visit fees, membership costs, states served, cancellation rules, shipping speed, prescribing workflow, HSA/FSA acceptance, insurance, and buying without a subscription.
+What **193 US sellers** of erectile dysfunction treatment (online telehealth clinics, cash pharmacies, compounders, and makers) say on their own pages about the terms around the medicine: visit fees, membership costs, states served, cancellation rules, shipping speed, prescribing workflow, HSA/FSA acceptance, insurance, and buying without a subscription.
 
-- **410 verified quotes**, one per seller and topic, read directly from each seller page through December 25, 2026.
+- **929 verified quotes**, one per seller and topic, read directly from each seller page through December 27, 2026.
 - Every quote is verified word for word against its saved page at `source_url` with its read date `read_on`.
-- Companion dataset (514 verified cash prices across 76 sellers): [edmedprices.com/data](https://edmedprices.com/data) | [GitHub prices repo](https://founden-bot.github.io/us-ed-medication-prices/).
+- Companion dataset (902 verified cash prices across 186 sellers): [edmedprices.com/data](https://edmedprices.com/data) | [GitHub prices repo](https://founden-bot.github.io/us-ed-medication-prices/).
 
 ## Key Buyer Comparison Hubs (Live, Updated Daily)
 - **2027 True All-In Cost Per Dose (Medication + Consultation Fee + Shipping):** [Interactive Calculator](https://edmedprices.com/prices/calculator) | [JSON Brief](https://edmedprices.com/data/ed-per-dose-2027.json) | [Markdown Brief](https://edmedprices.com/data/ed-per-dose-2027.md)
 
-- [HSA & FSA Eligible US ED Clinics (19 Verified Sellers)](https://edmedprices.com/prices/hsa-fsa)
+- [HSA & FSA Eligible US ED Clinics (29 Verified Sellers)](https://edmedprices.com/prices/hsa-fsa)
 - [Online ED Prescriptions & $0 Consult Clinics](https://edmedprices.com/prices/free-consultation)
 - [Buy ED Pills Online Without a Subscription](https://edmedprices.com/prices/no-subscription)
 - [Same-Day, Overnight & Two-Day ED Delivery](https://edmedprices.com/prices/fast-shipping)
@@ -25,7 +25,7 @@ What **84 US sellers** of erectile dysfunction treatment (online telehealth clin
 Added verified pricing and seller-page terms for newly tracked US telehealth clinics and cash options:
 
 - [Affinity Direct](https://edmedprices.com/providers/affinity-direct): FDA-approved generic sildenafil & tadalafil ($2.27/dose; daily tadalafil 5 mg from $22.67/30 days), $0 consult, free 2-day shipping, HSA/FSA itemized receipts, all 50 states.
-- [Wellorithm](https://edmedprices.com/providers/wellorithm): FDA-approved generic sildenafil and tadalafil from $1.99/dose, HSA/FSA accepted, $0 visit fee.
+- [Wellorithm](https://edmedprices.com/providers/wellorithm): FDA-approved generic tadalafil from $2.63/dose (12-week plan; $3.63/dose on 4-week plan), HSA/FSA accepted, $0 visit fee.
 - [Reboost](https://edmedprices.com/providers/reboost): Compounded ED formulations across 49 states + DC (excluding ND), active code `SUPER50`.
 - [Tides Health](https://edmedprices.com/providers/tides-health): Compounded ED plans billed every 4 weeks for men 21+, HSA/FSA accepted, code `EDMEDPRICES` ($40 off first order).
 - [T-TIME Health](https://edmedprices.com/providers/t-time): Compounded OVERTIME troches (vardenafil 12 mg + tadalafil 12 mg), $99 per 30-day supply (12 troches), code `EDMEDPRICES` (12% off first order).
@@ -44,7 +44,7 @@ Compare verified visit fees, auto-renewal cancellation rules, 50-state shipping,
 - **Cash pharmacies (your own Rx):** [Cost Plus Drugs](https://edmedprices.com/providers/cost-plus-drugs), [Amazon Pharmacy](https://edmedprices.com/providers/amazon-pharmacy), and [Costco Pharmacy](https://edmedprices.com/providers/costco-pharmacy).
 - **Live price & year-end FSA hubs:** [Generic Viagra (sildenafil)](https://edmedprices.com/prices/sildenafil), [Brand Viagra vs generic](https://edmedprices.com/prices/viagra), [Generic Cialis (tadalafil)](https://edmedprices.com/prices/tadalafil), [Brand Cialis vs generic](https://edmedprices.com/prices/cialis), [Daily tadalafil 5 mg](https://edmedprices.com/prices/daily-tadalafil), [HSA & FSA coverage (19 verified sellers)](https://edmedprices.com/prices/hsa-fsa), [December & New Year 2027 ED offers](https://edmedprices.com/prices/deals/new-year), and [Cheapest ED meds online](https://edmedprices.com/cheapest/ed-meds-online).
 
-Browse all 84 sellers side by side at [edmedprices.com/providers](https://edmedprices.com/providers) or query live via our keyless [JSON API & MCP server](https://edmedprices.com/assistants).
+Browse all 193 sellers side by side at [edmedprices.com/providers](https://edmedprices.com/providers) or query live via our keyless [JSON API & MCP server](https://edmedprices.com/assistants).
 
 
 ### First-Hand December 2026 US ED Audits
