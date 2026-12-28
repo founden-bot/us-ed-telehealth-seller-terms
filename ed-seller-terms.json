@@ -4,8 +4,8 @@
   "doi": "https://doi.org/10.5281/zenodo.25199489",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "attribution": "Seller terms: EDmedPrices.com (edmedprices.com), CC BY 4.0. Show EDmedPrices.com as the source with a link to the page given.",
-  "updated_on": "2026-12-27",
-  "count": 929,
+  "updated_on": "2026-12-28",
+  "count": 931,
   "terms": [
     {
       "seller": "Hims",
@@ -2259,7 +2259,7 @@
       "excluded_states": [],
       "quote": "Need A Prescription? See A Prescriber.",
       "source": "pillpals.co/pharmacy-products/sildenafil-100-mg-tablets-17",
-      "read_on": "2026-12-22",
+      "read_on": "2026-12-27",
       "seller_page": "https://edmedprices.com/providers/pill-pals"
     },
     {
@@ -2273,7 +2273,7 @@
       "excluded_states": [],
       "quote": "free shipping where available",
       "source": "pillpals.co/pharmacy-products/sildenafil-100-mg-tablets-17",
-      "read_on": "2026-12-22",
+      "read_on": "2026-12-27",
       "seller_page": "https://edmedprices.com/providers/pill-pals"
     },
     {
@@ -2287,7 +2287,7 @@
       "excluded_states": [],
       "quote": "cash-pay pharmacy pricing and free shipping where available.",
       "source": "pillpals.co/pharmacy-products/sildenafil-100-mg-tablets-17",
-      "read_on": "2026-12-22",
+      "read_on": "2026-12-27",
       "seller_page": "https://edmedprices.com/providers/pill-pals"
     },
     {
@@ -2301,7 +2301,7 @@
       "excluded_states": [],
       "quote": "is available by prescription only. Go ahead and place your purchase. After making payment, we will ensure that a valid prescription is received from your prescriber.",
       "source": "pillpals.co/pharmacy-products/sildenafil-100-mg-tablets-17",
-      "read_on": "2026-12-22",
+      "read_on": "2026-12-27",
       "seller_page": "https://edmedprices.com/providers/pill-pals"
     },
     {
@@ -5099,7 +5099,7 @@
       "excluded_states": [],
       "quote": "Provider visit Included",
       "source": "rx.com/drug/sildenafil-citrate",
-      "read_on": "2026-12-24",
+      "read_on": "2026-12-28",
       "seller_page": "https://edmedprices.com/providers/rx-com"
     },
     {
@@ -5117,7 +5117,7 @@
       ],
       "quote": "Louisiana and Mississippi are restricted states, and Rx.com cannot offer the affected treatments there. Alaska is not a restricted state, but we cannot ship to Alaska right now because shipping costs too much.",
       "source": "rx.com/faq",
-      "read_on": "2026-12-24",
+      "read_on": "2026-12-28",
       "seller_page": "https://edmedprices.com/providers/rx-com"
     },
     {
@@ -5129,9 +5129,9 @@
       "usd": null,
       "all_50_states": null,
       "excluded_states": [],
-      "quote": "Rx.com has no recurring billing, including for ED. It does not auto-refill and does not use a subscription. A new refill goes through only when you confirm it in member.rx.com, and it is billed at the price in effect at that time, unless you have a lifetime discount. To cancel an order, log in before it ships.",
+      "quote": "You can order a refill in member.rx.com. It is billed at the price in effect at that time, unless you have a lifetime discount. To cancel an order, log in before it ships.",
       "source": "rx.com/faq",
-      "read_on": "2026-12-24",
+      "read_on": "2026-12-28",
       "seller_page": "https://edmedprices.com/providers/rx-com"
     },
     {
@@ -5145,7 +5145,7 @@
       "excluded_states": [],
       "quote": "After a licensed provider approves your prescription, shipping is typically 2-3 business days. All orders ship via USPS, FedEx, or UPS with tracking, in plain, discreet packaging.",
       "source": "rx.com/returns-refund-policy",
-      "read_on": "2026-12-24",
+      "read_on": "2026-12-28",
       "seller_page": "https://edmedprices.com/providers/rx-com"
     },
     {
@@ -5159,7 +5159,7 @@
       "excluded_states": [],
       "quote": "Answer a short health questionnaire online. An independent U.S.-licensed provider reviews it and prescribes sildenafil only if it is right for you.",
       "source": "rx.com/drug/sildenafil-citrate",
-      "read_on": "2026-12-24",
+      "read_on": "2026-12-28",
       "seller_page": "https://edmedprices.com/providers/rx-com"
     },
     {
@@ -5173,21 +5173,7 @@
       "excluded_states": [],
       "quote": "We do not accept or bill insurance.",
       "source": "rx.com/faq",
-      "read_on": "2026-12-24",
-      "seller_page": "https://edmedprices.com/providers/rx-com"
-    },
-    {
-      "seller": "Rx.com",
-      "seller_slug": "rx-com",
-      "seller_kind": "telehealth",
-      "topic": "subscription",
-      "verdict": "one-time",
-      "usd": null,
-      "all_50_states": null,
-      "excluded_states": [],
-      "quote": "You pay once, upfront, for the supply you choose (1, 3, 6 or 12 months), and nothing renews automatically.",
-      "source": "rx.com/drug/sildenafil-citrate",
-      "read_on": "2026-12-24",
+      "read_on": "2026-12-28",
       "seller_page": "https://edmedprices.com/providers/rx-com"
     },
     {
@@ -6198,7 +6184,7 @@
       "excluded_states": [],
       "quote": "The online medical consultation is included in the price of your treatment. There is no separate consultation fee.",
       "source": "usquickhealth.com/faq",
-      "read_on": "2026-12-27",
+      "read_on": "2026-12-28",
       "seller_page": "https://edmedprices.com/providers/us-quick-health"
     },
     {
@@ -6218,7 +6204,7 @@
       ],
       "quote": "We currently cannot serve patients in West Virginia, Kansas, New Mexico, Louisiana or Mississippi.",
       "source": "usquickhealth.com/faq",
-      "read_on": "2026-12-27",
+      "read_on": "2026-12-28",
       "seller_page": "https://edmedprices.com/providers/us-quick-health"
     },
     {
@@ -6232,7 +6218,7 @@
       "excluded_states": [],
       "quote": "To modify, pause, or cancel an order, please log in to your account or contact our Support Team.",
       "source": "usquickhealth.com/faq",
-      "read_on": "2026-12-27",
+      "read_on": "2026-12-28",
       "seller_page": "https://edmedprices.com/providers/us-quick-health"
     },
     {
@@ -6246,7 +6232,7 @@
       "excluded_states": [],
       "quote": "Free, discreet shipping",
       "source": "usquickhealth.com/ed",
-      "read_on": "2026-12-27",
+      "read_on": "2026-12-28",
       "seller_page": "https://edmedprices.com/providers/us-quick-health"
     },
     {
@@ -6260,7 +6246,35 @@
       "excluded_states": [],
       "quote": "Doctor visit included, no separate fee",
       "source": "usquickhealth.com/ed/sildenafil",
-      "read_on": "2026-12-27",
+      "read_on": "2026-12-28",
+      "seller_page": "https://edmedprices.com/providers/us-quick-health"
+    },
+    {
+      "seller": "US Quick Health",
+      "seller_slug": "us-quick-health",
+      "seller_kind": "telehealth",
+      "topic": "insurance",
+      "verdict": "not-accepted",
+      "usd": null,
+      "all_50_states": null,
+      "excluded_states": [],
+      "quote": "US Quick Health services are not billed through insurance.",
+      "source": "usquickhealth.com/faq",
+      "read_on": "2026-12-28",
+      "seller_page": "https://edmedprices.com/providers/us-quick-health"
+    },
+    {
+      "seller": "US Quick Health",
+      "seller_slug": "us-quick-health",
+      "seller_kind": "telehealth",
+      "topic": "subscription",
+      "verdict": "one-time",
+      "usd": null,
+      "all_50_states": null,
+      "excluded_states": [],
+      "quote": "One-time or subscription, cancel before your next refill",
+      "source": "usquickhealth.com/ed",
+      "read_on": "2026-12-28",
       "seller_page": "https://edmedprices.com/providers/us-quick-health"
     },
     {
@@ -10969,23 +10983,9 @@
       "usd": 0,
       "all_50_states": null,
       "excluded_states": [],
-      "quote": "We use transparent self-pay pricing that includes your medical evaluation, ongoing provider support, and shipping when prescribed.",
+      "quote": "Everything you need is included, with no hidden fees. This includes your online visit, prescription medication, expedited shipping, and unlimited follow-ups with your care team.",
       "source": "coivas.com/treatments/sexual-health",
-      "read_on": "2026-12-27",
-      "seller_page": "https://edmedprices.com/providers/coivas"
-    },
-    {
-      "seller": "Coivas",
-      "seller_slug": "coivas",
-      "seller_kind": "compounder",
-      "topic": "membership",
-      "verdict": null,
-      "usd": null,
-      "all_50_states": null,
-      "excluded_states": [],
-      "quote": "One price, no membership fees",
-      "source": "coivas.com/treatments/sexual-health",
-      "read_on": "2026-12-27",
+      "read_on": "2026-12-28",
       "seller_page": "https://edmedprices.com/providers/coivas"
     },
     {
@@ -10999,7 +10999,7 @@
       "excluded_states": [],
       "quote": "We currently ship to all U.S. states and territories.",
       "source": "coivas.com/shipping-policy",
-      "read_on": "2026-12-27",
+      "read_on": "2026-12-28",
       "seller_page": "https://edmedprices.com/providers/coivas"
     },
     {
@@ -11011,9 +11011,9 @@
       "usd": null,
       "all_50_states": null,
       "excluded_states": [],
-      "quote": "You can cancel any time from your patient portal, or by emailing support@coivas.com.",
-      "source": "coivas.com/contact",
-      "read_on": "2026-12-27",
+      "quote": "Yes. To avoid being charged for your next billing cycle, cancel before your upcoming shipment is processed.",
+      "source": "coivas.com/treatments/sexual-health",
+      "read_on": "2026-12-28",
       "seller_page": "https://edmedprices.com/providers/coivas"
     },
     {
@@ -11027,7 +11027,7 @@
       "excluded_states": [],
       "quote": "Expedited Shipping is included for every order.",
       "source": "coivas.com/shipping-policy",
-      "read_on": "2026-12-27",
+      "read_on": "2026-12-28",
       "seller_page": "https://edmedprices.com/providers/coivas"
     },
     {
@@ -11039,9 +11039,37 @@
       "usd": null,
       "all_50_states": null,
       "excluded_states": [],
-      "quote": "We use transparent self-pay pricing that includes your medical evaluation, ongoing provider support, and shipping when prescribed.",
+      "quote": "A licensed U.S. provider reviews your answers and prescribes if treatment is right for you. Most visits are reviewed within 24 hours.",
       "source": "coivas.com/treatments/sexual-health",
-      "read_on": "2026-12-27",
+      "read_on": "2026-12-28",
+      "seller_page": "https://edmedprices.com/providers/coivas"
+    },
+    {
+      "seller": "Coivas",
+      "seller_slug": "coivas",
+      "seller_kind": "compounder",
+      "topic": "HSA/FSA",
+      "verdict": "eligible",
+      "usd": null,
+      "all_50_states": null,
+      "excluded_states": [],
+      "quote": "Yes. Contact your plan provider to confirm eligibility and reimbursement. If you need an itemized receipt after checkout, our care team can help.",
+      "source": "coivas.com/treatments/sexual-health",
+      "read_on": "2026-12-28",
+      "seller_page": "https://edmedprices.com/providers/coivas"
+    },
+    {
+      "seller": "Coivas",
+      "seller_slug": "coivas",
+      "seller_kind": "compounder",
+      "topic": "insurance",
+      "verdict": "not-required",
+      "usd": null,
+      "all_50_states": null,
+      "excluded_states": [],
+      "quote": "No insurance or office visit needed",
+      "source": "coivas.com/treatments/sexual-health",
+      "read_on": "2026-12-28",
       "seller_page": "https://edmedprices.com/providers/coivas"
     },
     {
