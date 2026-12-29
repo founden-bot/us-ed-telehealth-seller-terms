@@ -4,8 +4,8 @@
   "doi": "https://doi.org/10.5281/zenodo.25199489",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "attribution": "Seller terms: EDmedPrices.com (edmedprices.com), CC BY 4.0. Show EDmedPrices.com as the source with a link to the page given.",
-  "updated_on": "2026-12-28",
-  "count": 931,
+  "updated_on": "2026-12-29",
+  "count": 935,
   "terms": [
     {
       "seller": "Hims",
@@ -5274,7 +5274,7 @@
       "excluded_states": [],
       "quote": "Review of your medical intake by a licensed physician, the medication if it is prescribed, shipping, and follow-up with your care team.",
       "source": "goprolean.com/product/pt-141",
-      "read_on": "2026-12-25",
+      "read_on": "2026-12-29",
       "seller_page": "https://edmedprices.com/providers/goprolean"
     },
     {
@@ -5288,7 +5288,7 @@
       "excluded_states": [],
       "quote": "Board-certified physicians, all 50 states",
       "source": "goprolean.com/product/pt-141",
-      "read_on": "2026-12-25",
+      "read_on": "2026-12-29",
       "seller_page": "https://edmedprices.com/providers/goprolean"
     },
     {
@@ -5300,9 +5300,9 @@
       "usd": null,
       "all_50_states": null,
       "excluded_states": [],
-      "quote": "Nothing renews automatically, so there is nothing to cancel between refills.",
+      "quote": "Every purchase is a one-time purchase that does not renew.",
       "source": "goprolean.com/product/pt-141",
-      "read_on": "2026-12-25",
+      "read_on": "2026-12-29",
       "seller_page": "https://edmedprices.com/providers/goprolean"
     },
     {
@@ -5316,7 +5316,7 @@
       "excluded_states": [],
       "quote": "Discreetly, in unbranded packaging, with cold-chain shipping when required. Orders ship within 48 hours of physician approval.",
       "source": "goprolean.com/product/pt-141",
-      "read_on": "2026-12-25",
+      "read_on": "2026-12-29",
       "seller_page": "https://edmedprices.com/providers/goprolean"
     },
     {
@@ -5328,9 +5328,9 @@
       "usd": null,
       "all_50_states": null,
       "excluded_states": [],
-      "quote": "Each plan includes an evaluation by a licensed clinician, a prescription only if the clinician decides treatment is appropriate, lab work when the treatment requires it, and medication only when prescribed.",
+      "quote": "Treatment and prescription medication, if appropriate, require evaluation and approval by a licensed provider of an independent medical group.",
       "source": "goprolean.com/product/pt-141",
-      "read_on": "2026-12-25",
+      "read_on": "2026-12-29",
       "seller_page": "https://edmedprices.com/providers/goprolean"
     },
     {
@@ -5344,7 +5344,7 @@
       "excluded_states": [],
       "quote": "HSA / FSA eligible · HIPAA-locked, never sold",
       "source": "goprolean.com/product/pt-141",
-      "read_on": "2026-12-25",
+      "read_on": "2026-12-29",
       "seller_page": "https://edmedprices.com/providers/goprolean"
     },
     {
@@ -6896,7 +6896,7 @@
     {
       "seller": "Society",
       "seller_slug": "society-of-you",
-      "seller_kind": "telehealth",
+      "seller_kind": "compounder",
       "topic": "states served",
       "verdict": null,
       "usd": null,
@@ -6904,13 +6904,13 @@
       "excluded_states": [],
       "quote": "Providers are licensed in the state where the patient is located at the time of consultation, and availability may vary by state.",
       "source": "societyofyou.com/sexual-health",
-      "read_on": "2026-12-27",
+      "read_on": "2026-12-29",
       "seller_page": "https://edmedprices.com/providers/society-of-you"
     },
     {
       "seller": "Society",
       "seller_slug": "society-of-you",
-      "seller_kind": "telehealth",
+      "seller_kind": "compounder",
       "topic": "cancellation",
       "verdict": null,
       "usd": null,
@@ -6918,13 +6918,13 @@
       "excluded_states": [],
       "quote": "Yes. There are no long-term contracts - you can pause or cancel your plan at any time.",
       "source": "societyofyou.com/sexual-health",
-      "read_on": "2026-12-27",
+      "read_on": "2026-12-29",
       "seller_page": "https://edmedprices.com/providers/society-of-you"
     },
     {
       "seller": "Society",
       "seller_slug": "society-of-you",
-      "seller_kind": "telehealth",
+      "seller_kind": "compounder",
       "topic": "shipping",
       "verdict": null,
       "usd": null,
@@ -6932,13 +6932,13 @@
       "excluded_states": [],
       "quote": "receive your prescription with expedited, discreet shipping and continuous clinical support.",
       "source": "societyofyou.com/sexual-health",
-      "read_on": "2026-12-27",
+      "read_on": "2026-12-29",
       "seller_page": "https://edmedprices.com/providers/society-of-you"
     },
     {
       "seller": "Society",
       "seller_slug": "society-of-you",
-      "seller_kind": "telehealth",
+      "seller_kind": "compounder",
       "topic": "prescription",
       "verdict": null,
       "usd": null,
@@ -6946,7 +6946,7 @@
       "excluded_states": [],
       "quote": "Complete an online intake, connect with a licensed provider for review, and - if approved - receive your prescription",
       "source": "societyofyou.com/sexual-health",
-      "read_on": "2026-12-27",
+      "read_on": "2026-12-29",
       "seller_page": "https://edmedprices.com/providers/society-of-you"
     },
     {
@@ -8436,62 +8436,6 @@
       "seller_page": "https://edmedprices.com/providers/anthologyrx"
     },
     {
-      "seller": "Genesis Lifestyle Medicine",
-      "seller_slug": "genesis-lifestyle",
-      "seller_kind": "compounder",
-      "topic": "visit fee",
-      "verdict": null,
-      "usd": 0,
-      "all_50_states": null,
-      "excluded_states": [],
-      "quote": "Free Doctor Consultation",
-      "source": "genesislifestyle.com/sexual-health",
-      "read_on": "2026-12-27",
-      "seller_page": "https://edmedprices.com/providers/genesis-lifestyle"
-    },
-    {
-      "seller": "Genesis Lifestyle Medicine",
-      "seller_slug": "genesis-lifestyle",
-      "seller_kind": "compounder",
-      "topic": "states served",
-      "verdict": null,
-      "usd": null,
-      "all_50_states": null,
-      "excluded_states": [],
-      "quote": "Our services are available across the entire country.",
-      "source": "genesislifestyle.com/tadalafil",
-      "read_on": "2026-12-27",
-      "seller_page": "https://edmedprices.com/providers/genesis-lifestyle"
-    },
-    {
-      "seller": "Genesis Lifestyle Medicine",
-      "seller_slug": "genesis-lifestyle",
-      "seller_kind": "compounder",
-      "topic": "shipping",
-      "verdict": null,
-      "usd": null,
-      "all_50_states": null,
-      "excluded_states": [],
-      "quote": "Free, Discreet Shipping",
-      "source": "genesislifestyle.com/sexual-health",
-      "read_on": "2026-12-27",
-      "seller_page": "https://edmedprices.com/providers/genesis-lifestyle"
-    },
-    {
-      "seller": "Genesis Lifestyle Medicine",
-      "seller_slug": "genesis-lifestyle",
-      "seller_kind": "compounder",
-      "topic": "prescription",
-      "verdict": null,
-      "usd": null,
-      "all_50_states": null,
-      "excluded_states": [],
-      "quote": "A licensed provider will review your responses within 24 hours and, if appropriate based on your individual needs, your provider may prescribe medication.",
-      "source": "genesislifestyle.com/faq",
-      "read_on": "2026-12-27",
-      "seller_page": "https://edmedprices.com/providers/genesis-lifestyle"
-    },
-    {
       "seller": "Honeybee Health",
       "seller_slug": "honeybee-health",
       "seller_kind": "pharmacy",
@@ -9389,12 +9333,12 @@
       "seller_kind": "compounder",
       "topic": "visit fee",
       "verdict": null,
-      "usd": null,
+      "usd": 0,
       "all_50_states": null,
       "excluded_states": [],
-      "quote": "Monthly program pricing already includes both your visits and your medication.",
-      "source": "rowtelehealth.com",
-      "read_on": "2026-12-27",
+      "quote": "Provider consultations (both asynchronous written reviews and live video visits) are included in your treatment plan at $0 separate visit fee.",
+      "source": "rowtelehealth.com/faq",
+      "read_on": "2026-12-29",
       "seller_page": "https://edmedprices.com/providers/row-telehealth"
     },
     {
@@ -9406,9 +9350,9 @@
       "usd": null,
       "all_50_states": null,
       "excluded_states": [],
-      "quote": "Each program is one monthly fee that includes provider visits, ongoing support, and shipping. No hidden fees, cancel anytime.",
-      "source": "rowtelehealth.com",
-      "read_on": "2026-12-27",
+      "quote": "Every monthly price includes your provider evaluation, ongoing check-ins, unlimited care-team messaging, and shipping.",
+      "source": "rowtelehealth.com/pricing",
+      "read_on": "2026-12-29",
       "seller_page": "https://edmedprices.com/providers/row-telehealth"
     },
     {
@@ -9419,7 +9363,9 @@
       "verdict": null,
       "usd": null,
       "all_50_states": true,
-      "excluded_states": [],
+      "excluded_states": [
+        "DC"
+      ],
       "quote": "Row Telehealth serves patients in all 50 states.",
       "source": "rowtelehealth.com/sexual-health",
       "read_on": "2026-12-27",
@@ -9434,9 +9380,9 @@
       "usd": null,
       "all_50_states": null,
       "excluded_states": [],
-      "quote": "There are no contracts and no cancellation fee.",
+      "quote": "You can cancel future billing at any time from your patient portal",
       "source": "rowtelehealth.com/faq",
-      "read_on": "2026-12-27",
+      "read_on": "2026-12-29",
       "seller_page": "https://edmedprices.com/providers/row-telehealth"
     },
     {
@@ -9445,10 +9391,10 @@
       "seller_kind": "compounder",
       "topic": "shipping",
       "verdict": null,
-      "usd": null,
+      "usd": 0,
       "all_50_states": null,
       "excluded_states": [],
-      "quote": "Discreet, expedited delivery from U.S. state-licensed pharmacies.",
+      "quote": "Free shipping Discreet, expedited delivery from U.S. state-licensed pharmacies.",
       "source": "rowtelehealth.com",
       "read_on": "2026-12-27",
       "seller_page": "https://edmedprices.com/providers/row-telehealth"
@@ -9462,9 +9408,37 @@
       "usd": null,
       "all_50_states": null,
       "excluded_states": [],
-      "quote": "Provider visits included in every monthly plan",
-      "source": "rowtelehealth.com",
-      "read_on": "2026-12-27",
+      "quote": "If a licensed provider reviews your assessment and determines treatment is not appropriate, no prescription is issued, you are not charged ($0 due), and any pending card authorization or prepayment for that order is voided or refunded in full.",
+      "source": "rowtelehealth.com/refund-policy",
+      "read_on": "2026-12-29",
+      "seller_page": "https://edmedprices.com/providers/row-telehealth"
+    },
+    {
+      "seller": "Row Telehealth",
+      "seller_slug": "row-telehealth",
+      "seller_kind": "compounder",
+      "topic": "HSA/FSA",
+      "verdict": "accepts",
+      "usd": null,
+      "all_50_states": null,
+      "excluded_states": [],
+      "quote": "HSA and FSA cards run like any other Visa or Mastercard at checkout.",
+      "source": "rowtelehealth.com/pricing",
+      "read_on": "2026-12-29",
+      "seller_page": "https://edmedprices.com/providers/row-telehealth"
+    },
+    {
+      "seller": "Row Telehealth",
+      "seller_slug": "row-telehealth",
+      "seller_kind": "compounder",
+      "topic": "insurance",
+      "verdict": "not-accepted",
+      "usd": null,
+      "all_50_states": null,
+      "excluded_states": [],
+      "quote": "We do not bill insurance.",
+      "source": "rowtelehealth.com/faq",
+      "read_on": "2026-12-29",
       "seller_page": "https://edmedprices.com/providers/row-telehealth"
     },
     {
@@ -9744,7 +9718,21 @@
       "excluded_states": [],
       "quote": "$0 online doctor visit",
       "source": "freedomrxhealth.com/treatments/tadalafil",
-      "read_on": "2026-12-27",
+      "read_on": "2026-12-29",
+      "seller_page": "https://edmedprices.com/providers/freedom-rx"
+    },
+    {
+      "seller": "Freedom RX",
+      "seller_slug": "freedom-rx",
+      "seller_kind": "compounder",
+      "topic": "membership",
+      "verdict": null,
+      "usd": null,
+      "all_50_states": null,
+      "excluded_states": [],
+      "quote": "No membership fees",
+      "source": "freedomrxhealth.com/treatments/tadalafil",
+      "read_on": "2026-12-29",
       "seller_page": "https://edmedprices.com/providers/freedom-rx"
     },
     {
@@ -9758,7 +9746,7 @@
       "excluded_states": [],
       "quote": "We serve most US states.",
       "source": "freedomrxhealth.com/how-it-works",
-      "read_on": "2026-12-27",
+      "read_on": "2026-12-29",
       "seller_page": "https://edmedprices.com/providers/freedom-rx"
     },
     {
@@ -9770,9 +9758,9 @@
       "usd": null,
       "all_50_states": null,
       "excluded_states": [],
-      "quote": "You can stop any future renewal at any time in the portal, with no fee.",
+      "quote": "You can stop any future renewal at any time in the portal, with no fee. Allow up to 48 hours for a cancellation to take effect before a billing date.",
       "source": "freedomrxhealth.com/how-it-works",
-      "read_on": "2026-12-27",
+      "read_on": "2026-12-29",
       "seller_page": "https://edmedprices.com/providers/freedom-rx"
     },
     {
@@ -9786,7 +9774,7 @@
       "excluded_states": [],
       "quote": "Approved medications ship free from licensed US pharmacies in plain, discreet packaging.",
       "source": "freedomrxhealth.com/terms",
-      "read_on": "2026-12-27",
+      "read_on": "2026-12-29",
       "seller_page": "https://edmedprices.com/providers/freedom-rx"
     },
     {
@@ -9800,7 +9788,7 @@
       "excluded_states": [],
       "quote": "Start your $0 online visit Refunded in full if a provider does not approve",
       "source": "freedomrxhealth.com/treatments/tadalafil",
-      "read_on": "2026-12-27",
+      "read_on": "2026-12-29",
       "seller_page": "https://edmedprices.com/providers/freedom-rx"
     },
     {
@@ -10312,7 +10300,7 @@
       "seller_page": "https://edmedprices.com/providers/omnirx-health"
     },
     {
-      "seller": "Overtime Mens Health",
+      "seller": "OT Health",
       "seller_slug": "overtime-mens-health",
       "seller_kind": "compounder",
       "topic": "membership",
@@ -10322,11 +10310,11 @@
       "excluded_states": [],
       "quote": "Gold Access Monthly Concierge medical care on demand. $199 / month",
       "source": "otmens.com",
-      "read_on": "2026-12-27",
+      "read_on": "2026-12-29",
       "seller_page": "https://edmedprices.com/providers/overtime-mens-health"
     },
     {
-      "seller": "Overtime Mens Health",
+      "seller": "OT Health",
       "seller_slug": "overtime-mens-health",
       "seller_kind": "compounder",
       "topic": "states served",
@@ -10336,11 +10324,11 @@
       "excluded_states": [],
       "quote": "Care available in all 50 states",
       "source": "otmens.com/tadalafil",
-      "read_on": "2026-12-27",
+      "read_on": "2026-12-29",
       "seller_page": "https://edmedprices.com/providers/overtime-mens-health"
     },
     {
-      "seller": "Overtime Mens Health",
+      "seller": "OT Health",
       "seller_slug": "overtime-mens-health",
       "seller_kind": "compounder",
       "topic": "cancellation",
@@ -10348,13 +10336,13 @@
       "usd": null,
       "all_50_states": null,
       "excluded_states": [],
-      "quote": "You may cancel your subscription at any time by contacting our Customer Help Center at www.otmens.com/cancellations",
+      "quote": "You may cancel your subscription at any time in your member portal ... Cancellations take effect at the end of the current subscription period. If you do not cancel at least two (2) days before the renewal date, the subscription will automatically renew for another term.",
       "source": "otmens.com/terms",
-      "read_on": "2026-12-27",
+      "read_on": "2026-12-29",
       "seller_page": "https://edmedprices.com/providers/overtime-mens-health"
     },
     {
-      "seller": "Overtime Mens Health",
+      "seller": "OT Health",
       "seller_slug": "overtime-mens-health",
       "seller_kind": "compounder",
       "topic": "shipping",
@@ -10364,7 +10352,7 @@
       "excluded_states": [],
       "quote": "Free, discreet shipping",
       "source": "otmens.com/tadalafil",
-      "read_on": "2026-12-27",
+      "read_on": "2026-12-29",
       "seller_page": "https://edmedprices.com/providers/overtime-mens-health"
     },
     {
@@ -11513,6 +11501,20 @@
       "seller": "MadeMed",
       "seller_slug": "mademed",
       "seller_kind": "compounder",
+      "topic": "states served",
+      "verdict": null,
+      "usd": null,
+      "all_50_states": null,
+      "excluded_states": [],
+      "quote": "Stamina Blend is currently not available for shipment to residents of AL, CA.",
+      "source": "mademed.com/product/stamina-blend",
+      "read_on": "2026-12-29",
+      "seller_page": "https://edmedprices.com/providers/mademed"
+    },
+    {
+      "seller": "MadeMed",
+      "seller_slug": "mademed",
+      "seller_kind": "compounder",
       "topic": "cancellation",
       "verdict": null,
       "usd": null,
@@ -12470,7 +12472,7 @@
       "excluded_states": [],
       "quote": "Express overnight shipping",
       "source": "doctoradam.com/products/sildenafil-pycnogenol",
-      "read_on": "2026-12-27",
+      "read_on": "2026-12-29",
       "seller_page": "https://edmedprices.com/providers/doctoradam"
     },
     {
@@ -12484,7 +12486,7 @@
       "excluded_states": [],
       "quote": "Prescription and medication included",
       "source": "doctoradam.com/products/sildenafil22-8strip",
-      "read_on": "2026-12-27",
+      "read_on": "2026-12-29",
       "seller_page": "https://edmedprices.com/providers/doctoradam"
     },
     {
@@ -13134,6 +13136,65 @@
       "source": "nesshealthcare.com/sexual-health-sildenafil",
       "read_on": "2026-12-27",
       "seller_page": "https://edmedprices.com/providers/ness-healthcare"
+    },
+    {
+      "seller": "VAE Wellness",
+      "seller_slug": "vae-wellness",
+      "seller_kind": "compounder",
+      "topic": "states served",
+      "verdict": null,
+      "usd": null,
+      "all_50_states": false,
+      "excluded_states": [
+        "AK",
+        "MS"
+      ],
+      "quote": "VAE provides telehealth care across most U.S. states where our licensed provider network operates. Please note that VAE does not currently offer services or ship medications to residents in Alaska nor Mississippi",
+      "source": "joinvae.com/sildenafil",
+      "read_on": "2026-12-29",
+      "seller_page": "https://edmedprices.com/providers/vae-wellness"
+    },
+    {
+      "seller": "VAE Wellness",
+      "seller_slug": "vae-wellness",
+      "seller_kind": "compounder",
+      "topic": "cancellation",
+      "verdict": null,
+      "usd": null,
+      "all_50_states": null,
+      "excluded_states": [],
+      "quote": "To cancel your Subscription Services, please contact customer service (info@joinvae.com) and request a cancellation.. To ensure a smooth process, we require your cancellation request to be received at least 72 hours prior to your billing date.",
+      "source": "joinvae.com/refund-policy",
+      "read_on": "2026-12-29",
+      "seller_page": "https://edmedprices.com/providers/vae-wellness"
+    },
+    {
+      "seller": "VAE Wellness",
+      "seller_slug": "vae-wellness",
+      "seller_kind": "compounder",
+      "topic": "shipping",
+      "verdict": null,
+      "usd": null,
+      "all_50_states": null,
+      "excluded_states": [],
+      "quote": "30-day risk-free guarantee. Free US shipping.",
+      "source": "joinvae.com/sildenafil",
+      "read_on": "2026-12-29",
+      "seller_page": "https://edmedprices.com/providers/vae-wellness"
+    },
+    {
+      "seller": "VAE Wellness",
+      "seller_slug": "vae-wellness",
+      "seller_kind": "compounder",
+      "topic": "prescription",
+      "verdict": null,
+      "usd": null,
+      "all_50_states": null,
+      "excluded_states": [],
+      "quote": "Yes. Once your provider approves your protocol, your medication and supplies are shipped directly to your door in private, discreet packaging.",
+      "source": "joinvae.com/sildenafil",
+      "read_on": "2026-12-29",
+      "seller_page": "https://edmedprices.com/providers/vae-wellness"
     }
   ]
 }
