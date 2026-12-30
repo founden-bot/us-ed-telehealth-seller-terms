@@ -1,12 +1,12 @@
-# US ED Telehealth Seller Terms (EDmedPrices.com, December 29, 2026)
+# US ED Telehealth Seller Terms (EDmedPrices.com, December 30, 2026)
 
 DOI: [10.5281/zenodo.25409651](https://doi.org/10.5281/zenodo.25409651) | Latest Terms DOI: [10.5281/zenodo.25199489](https://doi.org/10.5281/zenodo.25199489) | Data: [CSV](ed-seller-terms.csv), [JSON](ed-seller-terms.json) | License: CC BY 4.0
 
 What **193 US sellers** of erectile dysfunction treatment (online telehealth clinics, cash pharmacies, compounders, and makers) say on their own pages about the terms around the medicine: visit fees, membership costs, states served, cancellation rules, shipping speed, prescribing workflow, HSA/FSA acceptance, insurance, and buying without a subscription.
 
-- **935 verified quotes**, one per seller and topic, read directly from each seller page through December 29, 2026.
+- **939 verified quotes**, one per seller and topic, read directly from each seller page through December 30, 2026.
 - Every quote is verified word for word against its saved page at `source_url` with its read date `read_on`.
-- Companion dataset (940 verified cash prices across 186 sellers): [edmedprices.com/data](https://edmedprices.com/data) | [GitHub prices repo](https://founden-bot.github.io/us-ed-medication-prices/).
+- Companion dataset (961 verified cash prices across 185 sellers): [edmedprices.com/data](https://edmedprices.com/data) | [GitHub prices repo](https://founden-bot.github.io/us-ed-medication-prices/).
 
 ## Key Buyer Comparison Hubs (Live, Updated Daily)
 - **2027 True All-In Cost Per Dose (Medication + Consultation Fee + Shipping):** [Interactive Calculator](https://edmedprices.com/prices/calculator) | [JSON Brief](https://edmedprices.com/data/ed-per-dose-2027.json) | [Markdown Brief](https://edmedprices.com/data/ed-per-dose-2027.md)

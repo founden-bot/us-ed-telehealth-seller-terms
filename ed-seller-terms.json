@@ -4,8 +4,8 @@
   "doi": "https://doi.org/10.5281/zenodo.25199489",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "attribution": "Seller terms: EDmedPrices.com (edmedprices.com), CC BY 4.0. Show EDmedPrices.com as the source with a link to the page given.",
-  "updated_on": "2026-12-29",
-  "count": 935,
+  "updated_on": "2026-12-30",
+  "count": 939,
   "terms": [
     {
       "seller": "Hims",
@@ -356,7 +356,7 @@
       "excluded_states": [],
       "quote": "Rex MD serves patients in all 50 states and ships medications for most prescriptions throughout the U.S.",
       "source": "rexmd.com",
-      "read_on": "2026-12-22",
+      "read_on": "2026-12-30",
       "seller_page": "https://edmedprices.com/providers/rexmd"
     },
     {
@@ -384,7 +384,7 @@
       "excluded_states": [],
       "quote": "Save up to 95% off generic Viagra®, Cialis® and Cialis® Daily and get free overnight shipping.",
       "source": "rexmd.com",
-      "read_on": "2026-12-22",
+      "read_on": "2026-12-30",
       "seller_page": "https://edmedprices.com/providers/rexmd"
     },
     {
@@ -398,7 +398,7 @@
       "excluded_states": [],
       "quote": "It starts with an online health consultation that allows a licensed medical provider to evaluate your symptoms and prescribe medication, when clinically appropriate.",
       "source": "rexmd.com",
-      "read_on": "2026-12-22",
+      "read_on": "2026-12-30",
       "seller_page": "https://edmedprices.com/providers/rexmd"
     },
     {
@@ -412,7 +412,7 @@
       "excluded_states": [],
       "quote": "While Rex MD does not accept insurance, our telehealth services often cost less than what you would pay using your insurance",
       "source": "rexmd.com",
-      "read_on": "2026-12-22",
+      "read_on": "2026-12-30",
       "seller_page": "https://edmedprices.com/providers/rexmd"
     },
     {
@@ -3463,7 +3463,7 @@
       "excluded_states": [],
       "quote": "An online medical consultation costs $19, which is lower than most doctor copays. Dr. B only charges for the medical consultation.",
       "source": "hidrb.com/care/mens-health/erectile-dysfunction",
-      "read_on": "2026-12-16",
+      "read_on": "2026-12-30",
       "seller_page": "https://edmedprices.com/providers/dr-b"
     },
     {
@@ -3475,9 +3475,9 @@
       "usd": null,
       "all_50_states": null,
       "excluded_states": [],
-      "quote": "$19 consult-no membership required",
+      "quote": "$19 consult—no membership required",
       "source": "hidrb.com/care/mens-health/erectile-dysfunction",
-      "read_on": "2026-12-22",
+      "read_on": "2026-12-30",
       "seller_page": "https://edmedprices.com/providers/dr-b"
     },
     {
@@ -3489,9 +3489,9 @@
       "usd": null,
       "all_50_states": null,
       "excluded_states": [],
-      "quote": "Pick up and pay for the medication at the pharmacy of your choice. Or, get it delivered.",
+      "quote": "If appropriate, they’ll send a prescription to your chosen local pharmacy for pickup, or an online pharmacy for delivery.",
       "source": "hidrb.com/care/mens-health/erectile-dysfunction",
-      "read_on": "2026-12-22",
+      "read_on": "2026-12-30",
       "seller_page": "https://edmedprices.com/providers/dr-b"
     },
     {
@@ -3503,9 +3503,9 @@
       "usd": null,
       "all_50_states": null,
       "excluded_states": [],
-      "quote": "When medications are prescribed, we let you choose the most affordable pharmacy",
+      "quote": "When medications are prescribed, we let you choose the most affordable or convenient pharmacy to fill the prescription.",
       "source": "hidrb.com/care/mens-health/erectile-dysfunction",
-      "read_on": "2026-12-16",
+      "read_on": "2026-12-30",
       "seller_page": "https://edmedprices.com/providers/dr-b"
     },
     {
@@ -3857,7 +3857,7 @@
       "excluded_states": [],
       "quote": "Every price includes the provider review and free 2-day discreet shipping, with no membership or consult fee, and you get a full refund if the provider does not approve treatment.",
       "source": "affinitydirect.com/ed/pricing",
-      "read_on": "2026-12-17",
+      "read_on": "2026-12-30",
       "seller_page": "https://edmedprices.com/providers/affinity-direct"
     },
     {
@@ -3871,7 +3871,7 @@
       "excluded_states": [],
       "quote": "No. Every supply can be bought once: it is charged at checkout and never renews. Auto-refill is optional, 15% off every supply, and you can cancel it anytime in the patient portal.",
       "source": "affinitydirect.com/ed/pricing",
-      "read_on": "2026-12-17",
+      "read_on": "2026-12-30",
       "seller_page": "https://edmedprices.com/providers/affinity-direct"
     },
     {
@@ -3885,7 +3885,7 @@
       "excluded_states": [],
       "quote": "Telehealth services are available in all 50 states. Every prescription is reviewed by a licensed provider in your state.",
       "source": "affinitydirect.com/ed/pricing",
-      "read_on": "2026-12-17",
+      "read_on": "2026-12-30",
       "seller_page": "https://edmedprices.com/providers/affinity-direct"
     },
     {
@@ -3899,7 +3899,7 @@
       "excluded_states": [],
       "quote": "Auto-refill is optional, 15% off every supply, and you can cancel it anytime in the patient portal.",
       "source": "affinitydirect.com/ed/pricing",
-      "read_on": "2026-12-17",
+      "read_on": "2026-12-30",
       "seller_page": "https://edmedprices.com/providers/affinity-direct"
     },
     {
@@ -3913,7 +3913,7 @@
       "excluded_states": [],
       "quote": "Provider review typically takes 24–48 hours. Approved orders ship free by 2-day delivery in plain packaging.",
       "source": "affinitydirect.com/ed",
-      "read_on": "2026-12-17",
+      "read_on": "2026-12-30",
       "seller_page": "https://edmedprices.com/providers/affinity-direct"
     },
     {
@@ -3927,7 +3927,7 @@
       "excluded_states": [],
       "quote": "Your intake is reviewed by a licensed provider in your state, typically within 24–48 hours; most patients never need a video call.",
       "source": "affinitydirect.com/ed/pricing",
-      "read_on": "2026-12-17",
+      "read_on": "2026-12-30",
       "seller_page": "https://edmedprices.com/providers/affinity-direct"
     },
     {
@@ -10484,7 +10484,7 @@
     {
       "seller": "RespondWell",
       "seller_slug": "respondwell",
-      "seller_kind": "compounder",
+      "seller_kind": "telehealth",
       "topic": "visit fee",
       "verdict": null,
       "usd": 0,
@@ -10498,7 +10498,7 @@
     {
       "seller": "RespondWell",
       "seller_slug": "respondwell",
-      "seller_kind": "compounder",
+      "seller_kind": "telehealth",
       "topic": "membership",
       "verdict": null,
       "usd": null,
@@ -10512,21 +10512,23 @@
     {
       "seller": "RespondWell",
       "seller_slug": "respondwell",
-      "seller_kind": "compounder",
+      "seller_kind": "telehealth",
       "topic": "states served",
       "verdict": null,
       "usd": null,
-      "all_50_states": null,
-      "excluded_states": [],
-      "quote": "Providers Licensed in all 50 States + DC",
-      "source": "respondwell.health/treatments/sexual-health",
-      "read_on": "2026-12-27",
+      "all_50_states": false,
+      "excluded_states": [
+        "SC"
+      ],
+      "quote": "ED Treatment is not offered in the following states: South Carolina.",
+      "source": "rwell.respondwell.health/daily-tadalafil",
+      "read_on": "2026-12-30",
       "seller_page": "https://edmedprices.com/providers/respondwell"
     },
     {
       "seller": "RespondWell",
       "seller_slug": "respondwell",
-      "seller_kind": "compounder",
+      "seller_kind": "telehealth",
       "topic": "cancellation",
       "verdict": null,
       "usd": null,
@@ -10540,7 +10542,7 @@
     {
       "seller": "RespondWell",
       "seller_slug": "respondwell",
-      "seller_kind": "compounder",
+      "seller_kind": "telehealth",
       "topic": "shipping",
       "verdict": null,
       "usd": null,
@@ -10554,7 +10556,7 @@
     {
       "seller": "RespondWell",
       "seller_slug": "respondwell",
-      "seller_kind": "compounder",
+      "seller_kind": "telehealth",
       "topic": "prescription",
       "verdict": null,
       "usd": null,
@@ -10563,6 +10565,20 @@
       "quote": "your consultation, medication, injection supplies, and free UPS Next Day Air shipping are all covered",
       "source": "respondwell.health/treatments/sexual-health",
       "read_on": "2026-12-27",
+      "seller_page": "https://edmedprices.com/providers/respondwell"
+    },
+    {
+      "seller": "RespondWell",
+      "seller_slug": "respondwell",
+      "seller_kind": "telehealth",
+      "topic": "HSA/FSA",
+      "verdict": "accepts",
+      "usd": null,
+      "all_50_states": null,
+      "excluded_states": [],
+      "quote": "Use your HSA/FSA",
+      "source": "rwell.respondwell.health/daily-tadalafil",
+      "read_on": "2026-12-30",
       "seller_page": "https://edmedprices.com/providers/respondwell"
     },
     {
@@ -10828,7 +10844,7 @@
       "excluded_states": [],
       "quote": "Includes your medication, provider review and shipping. No subscription.",
       "source": "uvghealth.com/products/sildenafil",
-      "read_on": "2026-12-27",
+      "read_on": "2026-12-30",
       "seller_page": "https://edmedprices.com/providers/uvg-health"
     },
     {
@@ -10842,9 +10858,9 @@
       "excluded_states": [
         "AL"
       ],
-      "quote": "49 states + DC Not available in 1 state. See the list (1) Pill isn’t available in Alabama",
+      "quote": "49 states + DC Not available in 1 state. See the list (1) Not in 1 state Pill isn’t available in Alabama",
       "source": "uvghealth.com/products/sildenafil",
-      "read_on": "2026-12-27",
+      "read_on": "2026-12-30",
       "seller_page": "https://edmedprices.com/providers/uvg-health"
     },
     {
@@ -10872,7 +10888,7 @@
       "excluded_states": [],
       "quote": "Free nationwide shipping",
       "source": "uvghealth.com/products/sildenafil",
-      "read_on": "2026-12-27",
+      "read_on": "2026-12-30",
       "seller_page": "https://edmedprices.com/providers/uvg-health"
     },
     {
@@ -10886,7 +10902,49 @@
       "excluded_states": [],
       "quote": "Charged only if a provider approves. Otherwise $0. ... Includes your medication, provider review and shipping.",
       "source": "uvghealth.com/products/sildenafil",
-      "read_on": "2026-12-27",
+      "read_on": "2026-12-30",
+      "seller_page": "https://edmedprices.com/providers/uvg-health"
+    },
+    {
+      "seller": "UVG Health",
+      "seller_slug": "uvg-health",
+      "seller_kind": "compounder",
+      "topic": "HSA/FSA",
+      "verdict": "accepts",
+      "usd": null,
+      "all_50_states": null,
+      "excluded_states": [],
+      "quote": "HSA and FSA cards can be used at checkout like any other card. Check with your plan whether a treatment qualifies.",
+      "source": "uvghealth.com/faq",
+      "read_on": "2026-12-30",
+      "seller_page": "https://edmedprices.com/providers/uvg-health"
+    },
+    {
+      "seller": "UVG Health",
+      "seller_slug": "uvg-health",
+      "seller_kind": "compounder",
+      "topic": "insurance",
+      "verdict": "not-accepted",
+      "usd": null,
+      "all_50_states": null,
+      "excluded_states": [],
+      "quote": "UVG doesn’t take insurance; you pay the price shown.",
+      "source": "uvghealth.com/faq",
+      "read_on": "2026-12-30",
+      "seller_page": "https://edmedprices.com/providers/uvg-health"
+    },
+    {
+      "seller": "UVG Health",
+      "seller_slug": "uvg-health",
+      "seller_kind": "compounder",
+      "topic": "subscription",
+      "verdict": "one-time",
+      "usd": null,
+      "all_50_states": null,
+      "excluded_states": [],
+      "quote": "Includes your medication, provider review and shipping. No subscription.",
+      "source": "uvghealth.com/products/sildenafil",
+      "read_on": "2026-12-30",
       "seller_page": "https://edmedprices.com/providers/uvg-health"
     },
     {
@@ -10965,7 +11023,7 @@
     {
       "seller": "Coivas",
       "seller_slug": "coivas",
-      "seller_kind": "compounder",
+      "seller_kind": "telehealth",
       "topic": "visit fee",
       "verdict": null,
       "usd": 0,
@@ -10973,13 +11031,13 @@
       "excluded_states": [],
       "quote": "Everything you need is included, with no hidden fees. This includes your online visit, prescription medication, expedited shipping, and unlimited follow-ups with your care team.",
       "source": "coivas.com/treatments/sexual-health",
-      "read_on": "2026-12-28",
+      "read_on": "2026-12-30",
       "seller_page": "https://edmedprices.com/providers/coivas"
     },
     {
       "seller": "Coivas",
       "seller_slug": "coivas",
-      "seller_kind": "compounder",
+      "seller_kind": "telehealth",
       "topic": "states served",
       "verdict": null,
       "usd": null,
@@ -10993,7 +11051,7 @@
     {
       "seller": "Coivas",
       "seller_slug": "coivas",
-      "seller_kind": "compounder",
+      "seller_kind": "telehealth",
       "topic": "cancellation",
       "verdict": null,
       "usd": null,
@@ -11001,13 +11059,13 @@
       "excluded_states": [],
       "quote": "Yes. To avoid being charged for your next billing cycle, cancel before your upcoming shipment is processed.",
       "source": "coivas.com/treatments/sexual-health",
-      "read_on": "2026-12-28",
+      "read_on": "2026-12-30",
       "seller_page": "https://edmedprices.com/providers/coivas"
     },
     {
       "seller": "Coivas",
       "seller_slug": "coivas",
-      "seller_kind": "compounder",
+      "seller_kind": "telehealth",
       "topic": "shipping",
       "verdict": null,
       "usd": null,
@@ -11021,7 +11079,7 @@
     {
       "seller": "Coivas",
       "seller_slug": "coivas",
-      "seller_kind": "compounder",
+      "seller_kind": "telehealth",
       "topic": "prescription",
       "verdict": null,
       "usd": null,
@@ -11029,13 +11087,13 @@
       "excluded_states": [],
       "quote": "A licensed U.S. provider reviews your answers and prescribes if treatment is right for you. Most visits are reviewed within 24 hours.",
       "source": "coivas.com/treatments/sexual-health",
-      "read_on": "2026-12-28",
+      "read_on": "2026-12-30",
       "seller_page": "https://edmedprices.com/providers/coivas"
     },
     {
       "seller": "Coivas",
       "seller_slug": "coivas",
-      "seller_kind": "compounder",
+      "seller_kind": "telehealth",
       "topic": "HSA/FSA",
       "verdict": "eligible",
       "usd": null,
@@ -11043,21 +11101,21 @@
       "excluded_states": [],
       "quote": "Yes. Contact your plan provider to confirm eligibility and reimbursement. If you need an itemized receipt after checkout, our care team can help.",
       "source": "coivas.com/treatments/sexual-health",
-      "read_on": "2026-12-28",
+      "read_on": "2026-12-30",
       "seller_page": "https://edmedprices.com/providers/coivas"
     },
     {
       "seller": "Coivas",
       "seller_slug": "coivas",
-      "seller_kind": "compounder",
+      "seller_kind": "telehealth",
       "topic": "insurance",
       "verdict": "not-required",
       "usd": null,
       "all_50_states": null,
       "excluded_states": [],
-      "quote": "No insurance or office visit needed",
-      "source": "coivas.com/treatments/sexual-health",
-      "read_on": "2026-12-28",
+      "quote": "No insurance. No runaround. No hidden costs.",
+      "source": "coivas.com",
+      "read_on": "2026-12-30",
       "seller_page": "https://edmedprices.com/providers/coivas"
     },
     {
@@ -12586,9 +12644,9 @@
       "usd": 49,
       "all_50_states": null,
       "excluded_states": [],
-      "quote": "Exam fee $ 49.00 $ 0.00",
+      "quote": "$225.00 + $49.00 exam + $30.00 shipping",
       "source": "myepmd.com/shop/ed-sexual-health/tadalafil",
-      "read_on": "2026-12-27",
+      "read_on": "2026-12-29",
       "seller_page": "https://edmedprices.com/providers/elitephysiqmd"
     },
     {
@@ -12600,7 +12658,7 @@
       "usd": null,
       "all_50_states": null,
       "excluded_states": [],
-      "quote": "$39 to activate, then $89/month.",
+      "quote": "$39 to activate, then $89/month. Your membership covers provider visits and shipping; treatment is priced separately.",
       "source": "myepmd.com/ed-sexual-health",
       "read_on": "2026-12-27",
       "seller_page": "https://edmedprices.com/providers/elitephysiqmd"
@@ -12642,9 +12700,9 @@
       "usd": null,
       "all_50_states": null,
       "excluded_states": [],
-      "quote": "Overnight shipping $ 30.00 $ 0.00",
+      "quote": "$225.00 + $49.00 exam + $30.00 shipping",
       "source": "myepmd.com/shop/ed-sexual-health/tadalafil",
-      "read_on": "2026-12-27",
+      "read_on": "2026-12-29",
       "seller_page": "https://edmedprices.com/providers/elitephysiqmd"
     },
     {
