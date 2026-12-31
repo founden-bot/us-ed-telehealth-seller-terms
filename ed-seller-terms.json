@@ -4,8 +4,8 @@
   "doi": "https://doi.org/10.5281/zenodo.25199489",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "attribution": "Seller terms: EDmedPrices.com (edmedprices.com), CC BY 4.0. Show EDmedPrices.com as the source with a link to the page given.",
-  "updated_on": "2026-12-30",
-  "count": 939,
+  "updated_on": "2026-12-31",
+  "count": 946,
   "terms": [
     {
       "seller": "Hims",
@@ -1536,9 +1536,9 @@
       "usd": null,
       "all_50_states": null,
       "excluded_states": [],
-      "quote": "How Would You Like To Pay? Subscribe & Save ... One-Time Purchase",
+      "quote": "How Would You Like To Pay? Subscribe & Save One-Time Purchase ... $132 billed once. No automatic renewal.",
       "source": "healthrx.com/products/sildenafil",
-      "read_on": "2026-12-24",
+      "read_on": "2026-12-31",
       "seller_page": "https://edmedprices.com/providers/healthrx"
     },
     {
@@ -2525,7 +2525,7 @@
       "excluded_states": [],
       "quote": "FREE Doctor Consultation – Quick phone consultation with licensed physicians",
       "source": "healthymale.com/erectile-dysfunction",
-      "read_on": "2026-12-22",
+      "read_on": "2026-12-31",
       "seller_page": "https://edmedprices.com/providers/healthymale"
     },
     {
@@ -2539,7 +2539,7 @@
       "excluded_states": [],
       "quote": "No automatic shipments, no surprise charges",
       "source": "healthymale.com/erectile-dysfunction",
-      "read_on": "2026-12-22",
+      "read_on": "2026-12-31",
       "seller_page": "https://edmedprices.com/providers/healthymale"
     },
     {
@@ -2553,7 +2553,7 @@
       "excluded_states": [],
       "quote": "FREE shipping on orders over $50 means more savings in your pocket.",
       "source": "healthymale.com/erectile-dysfunction",
-      "read_on": "2026-12-22",
+      "read_on": "2026-12-31",
       "seller_page": "https://edmedprices.com/providers/healthymale"
     },
     {
@@ -2567,7 +2567,7 @@
       "excluded_states": [],
       "quote": "FREE Prescription – No hidden consultation fees or prescription costs",
       "source": "healthymale.com/erectile-dysfunction",
-      "read_on": "2026-12-22",
+      "read_on": "2026-12-31",
       "seller_page": "https://edmedprices.com/providers/healthymale"
     },
     {
@@ -2581,6 +2581,20 @@
       "excluded_states": [],
       "quote": "Secure Medical's payment platform may accept certain HSA, FSA, or other eligible payment cards when supported by the payment processor and applicable transaction.",
       "source": "healthymale.com/faq",
+      "read_on": "2026-12-22",
+      "seller_page": "https://edmedprices.com/providers/healthymale"
+    },
+    {
+      "seller": "HealthyMale",
+      "seller_slug": "healthymale",
+      "seller_kind": "telehealth",
+      "topic": "subscription",
+      "verdict": "not-required",
+      "usd": null,
+      "all_50_states": null,
+      "excluded_states": [],
+      "quote": "Order the ED treatment you want, when you need it. No automatic shipments, no surprise charges",
+      "source": "healthymale.com/erectile-dysfunction",
       "read_on": "2026-12-22",
       "seller_page": "https://edmedprices.com/providers/healthymale"
     },
@@ -2785,7 +2799,7 @@
       "seller_slug": "shed",
       "seller_kind": "compounder",
       "topic": "HSA/FSA",
-      "verdict": "accepts",
+      "verdict": "eligible",
       "usd": null,
       "all_50_states": null,
       "excluded_states": [],
@@ -3519,7 +3533,7 @@
       "excluded_states": [],
       "quote": "Every price below includes your licensed provider’s review, your medication from a licensed U.S. pharmacy, and shipping. There is no membership fee and no insurance needed.",
       "source": "tides-health.com/pricing",
-      "read_on": "2026-12-22",
+      "read_on": "2026-12-31",
       "seller_page": "https://edmedprices.com/providers/tides-health"
     },
     {
@@ -3561,7 +3575,7 @@
       "excluded_states": [],
       "quote": "Your plan renews automatically at the price shown for that plan until you cancel. To stop the next charge, cancel any time before your next renewal date (email admin@tides-health.com if you need help).",
       "source": "tides-health.com/pricing",
-      "read_on": "2026-12-22",
+      "read_on": "2026-12-31",
       "seller_page": "https://edmedprices.com/providers/tides-health"
     },
     {
@@ -3575,7 +3589,7 @@
       "excluded_states": [],
       "quote": "Shipped in discreet packaging.",
       "source": "tides-health.com/pricing",
-      "read_on": "2026-12-22",
+      "read_on": "2026-12-31",
       "seller_page": "https://edmedprices.com/providers/tides-health"
     },
     {
@@ -3589,7 +3603,7 @@
       "excluded_states": [],
       "quote": "Every price below includes your licensed provider’s review, your medication from a licensed U.S. pharmacy, and shipping.",
       "source": "tides-health.com/pricing",
-      "read_on": "2026-12-22",
+      "read_on": "2026-12-31",
       "seller_page": "https://edmedprices.com/providers/tides-health"
     },
     {
@@ -5632,7 +5646,7 @@
       "seller_slug": "stackmd",
       "seller_kind": "compounder",
       "topic": "HSA/FSA",
-      "verdict": "accepts",
+      "verdict": "eligible",
       "usd": null,
       "all_50_states": null,
       "excluded_states": [],
@@ -6066,7 +6080,7 @@
       "seller_slug": "feelgood",
       "seller_kind": "compounder",
       "topic": "HSA/FSA",
-      "verdict": "eligible",
+      "verdict": "accepts",
       "usd": null,
       "all_50_states": null,
       "excluded_states": [],
@@ -10576,7 +10590,7 @@
       "usd": null,
       "all_50_states": null,
       "excluded_states": [],
-      "quote": "Use your HSA/FSA",
+      "quote": "You'll see clear pricing and can pay with HSA/FSA or credit/debit.",
       "source": "rwell.respondwell.health/daily-tadalafil",
       "read_on": "2026-12-30",
       "seller_page": "https://edmedprices.com/providers/respondwell"
@@ -12706,6 +12720,20 @@
       "seller_page": "https://edmedprices.com/providers/elitephysiqmd"
     },
     {
+      "seller": "ElitePhysiqMD",
+      "seller_slug": "elitephysiqmd",
+      "seller_kind": "telehealth",
+      "topic": "subscription",
+      "verdict": "one-time",
+      "usd": null,
+      "all_50_states": null,
+      "excluded_states": [],
+      "quote": "One-time orders include the required visit fee and shipping each time and are not eligible for member benefits.",
+      "source": "myepmd.com/shop/ed-sexual-health/tadalafil",
+      "read_on": "2026-12-29",
+      "seller_page": "https://edmedprices.com/providers/elitephysiqmd"
+    },
+    {
       "seller": "FitFlow",
       "seller_slug": "fitflow",
       "seller_kind": "compounder",
@@ -13253,6 +13281,76 @@
       "source": "joinvae.com/sildenafil",
       "read_on": "2026-12-29",
       "seller_page": "https://edmedprices.com/providers/vae-wellness"
+    },
+    {
+      "seller": "EllieMD",
+      "seller_slug": "elliemd",
+      "seller_kind": "compounder",
+      "topic": "visit fee",
+      "verdict": null,
+      "usd": 0,
+      "all_50_states": null,
+      "excluded_states": [],
+      "quote": "Medical Consultation Included",
+      "source": "elliemd.com/product/the_thrill_pill",
+      "read_on": "2026-12-31",
+      "seller_page": "https://edmedprices.com/providers/elliemd"
+    },
+    {
+      "seller": "EllieMD",
+      "seller_slug": "elliemd",
+      "seller_kind": "compounder",
+      "topic": "cancellation",
+      "verdict": null,
+      "usd": null,
+      "all_50_states": null,
+      "excluded_states": [],
+      "quote": "Cancel from the patient portal or by contacting support at least 48 hours before your next order.",
+      "source": "elliemd.com/product/the_thrill_pill",
+      "read_on": "2026-12-31",
+      "seller_page": "https://edmedprices.com/providers/elliemd"
+    },
+    {
+      "seller": "EllieMD",
+      "seller_slug": "elliemd",
+      "seller_kind": "compounder",
+      "topic": "shipping",
+      "verdict": null,
+      "usd": 0,
+      "all_50_states": null,
+      "excluded_states": [],
+      "quote": "Free Shipping",
+      "source": "elliemd.com/product/the_thrill_pill",
+      "read_on": "2026-12-31",
+      "seller_page": "https://edmedprices.com/providers/elliemd"
+    },
+    {
+      "seller": "EllieMD",
+      "seller_slug": "elliemd",
+      "seller_kind": "compounder",
+      "topic": "prescription",
+      "verdict": null,
+      "usd": null,
+      "all_50_states": null,
+      "excluded_states": [],
+      "quote": "Provider prescribed · Dispensed by CLOVERx pharmacy",
+      "source": "elliemd.com/product/the_thrill_pill",
+      "read_on": "2026-12-31",
+      "seller_page": "https://edmedprices.com/providers/elliemd"
+    },
+    {
+      "seller": "EllieMD",
+      "seller_slug": "elliemd",
+      "seller_kind": "compounder",
+      "topic": "HSA/FSA",
+      "verdict": "eligible",
+      "usd": null,
+      "all_50_states": null,
+      "excluded_states": [],
+      "quote": "HSA/FSA Eligible",
+      "source": "elliemd.com/product/the_thrill_pill",
+      "read_on": "2026-12-31",
+      "seller_page": "https://edmedprices.com/providers/elliemd"
     }
   ]
 }
