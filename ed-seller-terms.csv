@@ -112,30 +112,25 @@ HealthRX,healthrx,compounder,subscription,one-time,,,,How Would You Like To Pay?
 Defy Medical,defy-medical,telehealth,membership,,0,,,"Defy Medical doesn’t lock patients into subscriptions or contracts, and patients only pay for the services they utilize.",defymedical.com/faq/how-much-does-ed-treatment-cost-with-defy-medical,2027-01-01,https://edmedprices.com/providers/defy-medical
 Defy Medical,defy-medical,telehealth,states served,,,,,In addition to our nationwide telemedicine options,defymedical.com/services/erectile-disfunction,2027-01-01,https://edmedprices.com/providers/defy-medical
 Defy Medical,defy-medical,telehealth,subscription,not-required,,,,No subscriptions or contracts,defymedical.com/services/erectile-disfunction,2027-01-01,https://edmedprices.com/providers/defy-medical
-Mark Cuban Cost Plus Drug Company,cost-plus-drugs,pharmacy,states served,,,true,,"Our pharmacy partners deliver to all 50 U.S. states, Washington, D.C., U.S. territories (Puerto Rico, Guam, USVI), and military/diplomatic addresses (APO/FPO/DPO).",costplusdrugs.com/faq,2026-12-24,https://edmedprices.com/providers/cost-plus-drugs
+Mark Cuban Cost Plus Drug Company,cost-plus-drugs,pharmacy,states served,,,true,,"Our pharmacy partners deliver to all 50 U.S. states, Washington, D.C., U.S. territories (Puerto Rico, Guam, USVI), and military/diplomatic addresses (APO/FPO/DPO).",costplusdrugs.com/faq,2027-01-01,https://edmedprices.com/providers/cost-plus-drugs
 Mark Cuban Cost Plus Drug Company,cost-plus-drugs,pharmacy,shipping,,,,,"Your final cost will include shipping and taxes, which vary by location.
 
-- Manufacturing
-
-
+Manufacturing
 
 $1.50
 
-- 15% Markup
-
-
-
-
+15% Markup
 
 $0.22
 
-- Pharmacy Labor
-
-
+Pharmacy Labor
 
 $5.00
 
-- Standard Shipping",costplusdrugs.com/medications/sildenafilcitrate-20mg-tablet,2026-11-30,https://edmedprices.com/providers/cost-plus-drugs
+Standard Shipping
+*Additional cost at checkout
+
+$5.25",costplusdrugs.com/medications/sildenafilcitrate-20mg-tablet,2027-01-01,https://edmedprices.com/providers/cost-plus-drugs
 Mark Cuban Cost Plus Drug Company,cost-plus-drugs,pharmacy,prescription,,,,,Prescription Required,costplusdrugs.com/medications/sildenafilcitrate-20mg-tablet,2027-01-01,https://edmedprices.com/providers/cost-plus-drugs
 Amazon Pharmacy,amazon-pharmacy,pharmacy,shipping,,,,,"Fast, free delivery",pharmacy.amazon.com/dp/B084BVJZM2,2027-01-01,https://edmedprices.com/providers/amazon-pharmacy
 Amazon Pharmacy,amazon-pharmacy,pharmacy,prescription,,,,,Rx required,pharmacy.amazon.com/dp/B084BVJZM2,2027-01-01,https://edmedprices.com/providers/amazon-pharmacy
